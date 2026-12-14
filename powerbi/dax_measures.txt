@@ -1,0 +1,15 @@
+Revenue = SUM(sales_clean[revenue])
+
+Orders = DISTINCTCOUNT(sales_clean[invoice_no])
+
+Customers = DISTINCTCOUNT(sales_clean[customer_id])
+
+Avg Order Value = DIVIDE([Revenue], [Orders])
+
+Repeat Customers = COUNTROWS(FILTER(rfm, rfm[frequency] >= 2))
+
+Repeat Rate = DIVIDE([Repeat Customers], COUNTROWS(rfm))
+
+At Risk Revenue = CALCULATE(SUM(rfm[monetary]), rfm[segment] = "At Risk")
+
+At Risk Share = DIVIDE([At Risk Revenue], SUM(rfm[monetary]))

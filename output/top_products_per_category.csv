@@ -1,0 +1,19 @@
+category,product_name,revenue_thousand,rnk
+Beauty,Beauty Item 16,340.0,1
+Beauty,Beauty Item 13,336.0,2
+Beauty,Beauty Item 12,324.0,3
+Electronics,Electronics Item 1,6675.0,1
+Electronics,Electronics Item 13,6588.0,2
+Electronics,Electronics Item 17,5784.0,3
+Fashion,Fashion Item 19,960.0,1
+Fashion,Fashion Item 14,930.0,2
+Fashion,Fashion Item 7,717.0,3
+Grocery,Grocery Item 6,205.0,1
+Grocery,Grocery Item 2,180.0,2
+Grocery,Grocery Item 17,166.0,3
+Home,Home Item 4,1430.0,1
+Home,Home Item 16,1427.0,2
+Home,Home Item 17,1288.0,3
+Sports,Sports Item 16,1540.0,1
+Sports,Sports Item 10,1383.0,2
+Sports,Sports Item 6,1126.0,3

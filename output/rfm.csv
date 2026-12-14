@@ -1,0 +1,2494 @@
+customer_id,recency_days,frequency,monetary,R,F,M,segment,city
+C00001,343,3,10239.0,1,3,2,At Risk,Bengaluru
+C00002,75,7,90949.0,4,5,5,Champions,Kolkata
+C00003,354,2,31796.0,1,2,3,Lost,Hyderabad
+C00004,128,10,121580.0,3,5,5,Loyal,Chennai
+C00005,139,3,50227.0,3,3,4,Loyal,Hyderabad
+C00006,9,4,89505.0,5,4,5,Champions,Pune
+C00007,110,6,47402.0,4,5,4,Champions,Bengaluru
+C00008,374,5,61554.5,1,4,4,At Risk,Delhi
+C00009,128,2,10454.0,3,2,2,Need Attention,Bengaluru
+C00010,299,1,31474.0,2,1,3,Need Attention,Pune
+C00011,21,2,24114.0,5,2,3,New or Promising,Chennai
+C00012,256,2,15846.0,2,2,2,Need Attention,Jaipur
+C00013,446,1,42615.0,1,1,4,Lost,Mumbai
+C00014,161,1,74748.5,3,1,4,Need Attention,Hyderabad
+C00015,105,5,88327.0,4,4,5,Champions,Jaipur
+C00016,27,2,2711.0,5,2,1,New or Promising,Delhi
+C00017,17,5,49107.5,5,4,4,Champions,Pune
+C00018,100,7,65648.5,4,5,4,Champions,Jaipur
+C00019,418,1,2496.0,1,1,1,Lost,Jaipur
+C00020,185,3,40627.0,3,3,4,Loyal,Pune
+C00021,257,2,12876.0,2,2,2,Need Attention,Jaipur
+C00022,422,1,22760.0,1,1,3,Lost,Mumbai
+C00023,126,4,108753.5,3,4,5,Loyal,Kolkata
+C00024,37,5,97291.0,5,4,5,Champions,Pune
+C00025,108,1,3560.0,4,1,1,New or Promising,Chennai
+C00026,346,1,5080.0,1,1,1,Lost,Jaipur
+C00027,182,3,38760.0,3,3,3,Loyal,Kolkata
+C00028,128,4,34391.5,3,4,3,Loyal,Mumbai
+C00029,164,1,3720.5,3,1,1,Need Attention,Jaipur
+C00030,520,1,3050.0,1,1,1,Lost,Kolkata
+C00031,145,1,28250.0,3,1,3,Need Attention,Bengaluru
+C00032,329,2,1474.0,1,2,1,Lost,Pune
+C00033,137,5,80310.0,3,4,5,Loyal,Kolkata
+C00034,275,1,3942.5,2,1,1,Need Attention,Mumbai
+C00036,394,1,21321.0,1,1,3,Lost,Mumbai
+C00037,140,1,4346.0,3,1,1,Need Attention,Hyderabad
+C00038,351,2,11049.5,1,2,2,Lost,Jaipur
+C00039,4,2,20439.0,5,2,3,New or Promising,Hyderabad
+C00040,33,2,21160.0,5,2,3,New or Promising,Bengaluru
+C00041,100,1,8440.0,4,1,2,New or Promising,Jaipur
+C00042,70,5,41386.0,4,4,4,Champions,Hyderabad
+C00043,108,3,13325.0,4,3,2,Loyal,Delhi
+C00044,165,3,53279.0,3,3,4,Loyal,Pune
+C00045,157,3,21765.0,3,3,3,Loyal,Kolkata
+C00046,191,5,59695.5,3,4,4,Loyal,Hyderabad
+C00047,38,1,19246.0,5,1,2,New or Promising,Jaipur
+C00048,106,1,7280.0,4,1,2,New or Promising,Delhi
+C00049,220,5,48897.0,2,4,4,At Risk,Kolkata
+C00050,24,7,119620.0,5,5,5,Champions,Bengaluru
+C00051,49,2,22408.0,4,2,3,New or Promising,Kolkata
+C00052,215,1,66087.0,2,1,4,Need Attention,Hyderabad
+C00053,109,1,4320.0,4,1,1,New or Promising,Pune
+C00054,110,4,36075.5,4,4,3,Champions,Kolkata
+C00055,294,4,27027.0,2,4,3,At Risk,Jaipur
+C00056,44,1,1820.0,5,1,1,New or Promising,Chennai
+C00057,317,1,49081.0,2,1,4,Need Attention,Pune
+C00058,151,1,3520.0,3,1,1,Need Attention,Hyderabad
+C00059,22,6,47097.5,5,5,4,Champions,Delhi
+C00060,69,9,133447.5,4,5,5,Champions,Mumbai
+C00061,21,5,68887.0,5,4,4,Champions,Delhi
+C00062,105,1,4096.0,4,1,1,New or Promising,Kolkata
+C00063,208,7,23379.0,3,5,3,Loyal,Delhi
+C00064,96,1,1231.5,4,1,1,New or Promising,Mumbai
+C00065,5,5,41166.0,5,4,4,Champions,Mumbai
+C00066,39,1,15200.0,5,1,2,New or Promising,Pune
+C00067,87,8,80897.0,4,5,5,Champions,Bengaluru
+C00068,114,1,3188.0,4,1,1,New or Promising,Hyderabad
+C00069,1,4,19867.0,5,4,3,Champions,Pune
+C00070,74,6,56910.5,4,5,4,Champions,Chennai
+C00071,102,1,11288.0,4,1,2,New or Promising,Hyderabad
+C00072,82,1,5443.0,4,1,1,New or Promising,Hyderabad
+C00073,384,3,6810.0,1,3,1,At Risk,Jaipur
+C00074,193,1,6732.0,3,1,1,Need Attention,Mumbai
+C00075,69,1,4896.0,4,1,1,New or Promising,Kolkata
+C00076,9,3,93835.0,5,3,5,Loyal,Mumbai
+C00077,20,3,24527.5,5,3,3,Loyal,Hyderabad
+C00078,394,2,65656.0,1,2,4,Lost,Pune
+C00079,357,1,1016.0,1,1,1,Lost,Bengaluru
+C00080,222,1,14170.0,2,1,2,Need Attention,Bengaluru
+C00081,70,3,17939.5,4,3,2,Loyal,Mumbai
+C00082,526,1,1387.0,1,1,1,Lost,Delhi
+C00083,144,1,23979.5,3,1,3,Need Attention,Bengaluru
+C00084,69,1,5900.0,4,1,1,New or Promising,Mumbai
+C00085,18,3,43123.0,5,3,4,Loyal,Pune
+C00086,391,8,83451.0,1,5,5,At Risk,Jaipur
+C00087,468,3,78342.0,1,3,5,At Risk,Delhi
+C00088,73,1,1941.0,4,1,1,New or Promising,Pune
+C00089,352,1,1090.0,1,1,1,Lost,Hyderabad
+C00090,71,5,70314.0,4,4,4,Champions,Chennai
+C00091,188,2,19086.0,3,2,2,Need Attention,Jaipur
+C00092,185,3,102092.0,3,3,5,Loyal,Hyderabad
+C00093,147,1,14075.0,3,1,2,Need Attention,Delhi
+C00094,9,3,72645.0,5,3,4,Loyal,Kolkata
+C00095,129,2,78884.0,3,2,5,Need Attention,Jaipur
+C00096,81,2,16563.0,4,2,2,New or Promising,Bengaluru
+C00097,237,6,99943.5,2,5,5,At Risk,Chennai
+C00098,394,3,93230.0,1,3,5,At Risk,Pune
+C00099,24,4,24412.0,5,4,3,Champions,Mumbai
+C00100,334,5,73742.5,1,4,4,At Risk,Delhi
+C00101,262,1,2310.0,2,1,1,Need Attention,Delhi
+C00102,65,4,10934.5,4,4,2,Champions,Pune
+C00103,10,4,52078.0,5,4,4,Champions,Chennai
+C00104,160,6,71389.0,3,5,4,Loyal,Jaipur
+C00105,5,1,18352.0,5,1,2,New or Promising,Chennai
+C00106,484,1,6240.0,1,1,1,Lost,Pune
+C00107,28,2,16088.5,5,2,2,New or Promising,Hyderabad
+C00108,535,1,6033.5,1,1,1,Lost,Delhi
+C00109,124,1,64181.0,3,1,4,Need Attention,Bengaluru
+C00110,479,6,138883.5,1,5,5,At Risk,Chennai
+C00111,162,1,22255.0,3,1,3,Need Attention,Pune
+C00112,154,3,12483.5,3,3,2,Loyal,Bengaluru
+C00113,13,4,85426.5,5,4,5,Champions,Mumbai
+C00114,363,8,61937.5,1,5,4,At Risk,Jaipur
+C00115,389,1,3260.0,1,1,1,Lost,Mumbai
+C00116,186,1,36360.0,3,1,3,Need Attention,Delhi
+C00117,303,4,35227.0,2,4,3,At Risk,Hyderabad
+C00118,166,3,61855.0,3,3,4,Loyal,Delhi
+C00119,81,1,4549.0,4,1,1,New or Promising,Pune
+C00120,386,1,1610.0,1,1,1,Lost,Delhi
+C00121,246,3,74302.5,2,3,4,At Risk,Bengaluru
+C00122,478,2,8284.0,1,2,2,Lost,Bengaluru
+C00123,206,8,324411.0,3,5,5,Loyal,Pune
+C00124,416,1,32020.0,1,1,3,Lost,Jaipur
+C00125,21,1,34081.0,5,1,3,New or Promising,Pune
+C00126,64,2,5735.0,4,2,1,New or Promising,Chennai
+C00127,514,1,1600.0,1,1,1,Lost,Mumbai
+C00128,47,3,59655.5,5,3,4,Loyal,Pune
+C00129,23,4,73458.0,5,4,4,Champions,Pune
+C00130,163,1,24440.0,3,1,3,Need Attention,Delhi
+C00131,5,3,35096.0,5,3,3,Loyal,Chennai
+C00132,4,11,192420.5,5,5,5,Champions,Mumbai
+C00133,188,4,135805.0,3,4,5,Loyal,Delhi
+C00134,47,7,60685.0,5,5,4,Champions,Hyderabad
+C00135,406,1,2820.0,1,1,1,Lost,Kolkata
+C00136,293,1,870.0,2,1,1,Need Attention,Pune
+C00137,4,1,52225.0,5,1,4,New or Promising,Jaipur
+C00138,129,1,8986.5,3,1,2,Need Attention,Kolkata
+C00139,131,2,28841.0,3,2,3,Need Attention,Bengaluru
+C00140,6,4,87391.0,5,4,5,Champions,Chennai
+C00141,270,1,9241.0,2,1,2,Need Attention,Bengaluru
+C00142,117,1,650.0,3,1,1,Need Attention,Bengaluru
+C00143,108,1,32288.0,4,1,3,New or Promising,Pune
+C00144,99,5,39740.0,4,4,3,Champions,Mumbai
+C00145,53,8,117365.0,4,5,5,Champions,Hyderabad
+C00146,267,4,65539.0,2,4,4,At Risk,Hyderabad
+C00147,234,2,20004.5,2,2,3,Need Attention,Chennai
+C00148,480,9,202894.0,1,5,5,At Risk,Bengaluru
+C00149,144,4,64674.0,3,4,4,Loyal,Mumbai
+C00150,233,1,1140.0,2,1,1,Need Attention,Kolkata
+C00151,250,2,10134.5,2,2,2,Need Attention,Hyderabad
+C00152,95,1,2793.0,4,1,1,New or Promising,Jaipur
+C00153,518,1,2666.0,1,1,1,Lost,Hyderabad
+C00154,404,4,130206.5,1,4,5,At Risk,Kolkata
+C00155,77,4,55322.0,4,4,4,Champions,Kolkata
+C00156,260,1,3264.0,2,1,1,Need Attention,Delhi
+C00157,339,4,24280.0,1,4,3,At Risk,Kolkata
+C00158,335,3,77404.0,1,3,5,At Risk,Kolkata
+C00159,43,3,17686.0,5,3,2,Loyal,Chennai
+C00160,250,1,43280.0,2,1,4,Need Attention,Delhi
+C00161,109,1,6741.5,4,1,1,New or Promising,Kolkata
+C00162,141,2,10664.0,3,2,2,Need Attention,Mumbai
+C00163,8,9,69617.0,5,5,4,Champions,Jaipur
+C00164,282,8,79650.0,2,5,5,At Risk,Pune
+C00165,17,4,28438.0,5,4,3,Champions,Bengaluru
+C00166,490,5,93380.0,1,4,5,At Risk,Bengaluru
+C00167,164,1,10645.0,3,1,2,Need Attention,Chennai
+C00168,97,6,61240.0,4,5,4,Champions,Kolkata
+C00169,50,2,28728.0,4,2,3,New or Promising,Bengaluru
+C00170,328,2,14748.0,1,2,2,Lost,Pune
+C00171,62,1,7706.0,4,1,2,New or Promising,Hyderabad
+C00172,71,1,16620.0,4,1,2,New or Promising,Pune
+C00173,10,4,71189.0,5,4,4,Champions,Pune
+C00174,399,5,86067.5,1,4,5,At Risk,Chennai
+C00175,210,1,15135.0,3,1,2,Need Attention,Mumbai
+C00176,295,1,15450.0,2,1,2,Need Attention,Jaipur
+C00177,103,2,34474.0,4,2,3,New or Promising,Chennai
+C00178,477,1,23690.0,1,1,3,Lost,Kolkata
+C00179,31,5,123378.0,5,4,5,Champions,Hyderabad
+C00180,452,2,27804.0,1,2,3,Lost,Delhi
+C00181,9,1,27424.0,5,1,3,New or Promising,Jaipur
+C00182,369,1,2802.5,1,1,1,Lost,Jaipur
+C00183,56,3,14513.5,4,3,2,Loyal,Pune
+C00184,284,3,46617.0,2,3,4,At Risk,Hyderabad
+C00185,33,5,117588.0,5,4,5,Champions,Pune
+C00186,230,8,112720.5,2,5,5,At Risk,Bengaluru
+C00187,61,3,28324.5,4,3,3,Loyal,Mumbai
+C00188,217,1,21882.0,2,1,3,Need Attention,Kolkata
+C00189,280,7,142440.5,2,5,5,At Risk,Mumbai
+C00190,98,1,4267.5,4,1,1,New or Promising,Jaipur
+C00191,57,3,7317.0,4,3,2,Loyal,Chennai
+C00192,224,3,59555.5,2,3,4,At Risk,Kolkata
+C00193,243,1,32584.0,2,1,3,Need Attention,Mumbai
+C00194,210,3,15910.5,3,3,2,Loyal,Pune
+C00195,2,2,12646.0,5,2,2,New or Promising,Pune
+C00196,128,6,155429.0,3,5,5,Loyal,Delhi
+C00197,71,3,13155.0,4,3,2,Loyal,Jaipur
+C00198,106,1,8669.0,4,1,2,New or Promising,Bengaluru
+C00199,253,1,72693.0,2,1,4,Need Attention,Pune
+C00200,332,1,13195.0,1,1,2,Lost,Kolkata
+C00201,179,3,13732.0,3,3,2,Loyal,Bengaluru
+C00202,15,6,94682.0,5,5,5,Champions,Jaipur
+C00203,213,2,43908.0,2,2,4,Need Attention,Hyderabad
+C00204,8,2,2572.0,5,2,1,New or Promising,Bengaluru
+C00205,340,8,111169.0,1,5,5,At Risk,Chennai
+C00206,192,3,33197.0,3,3,3,Loyal,Kolkata
+C00207,54,1,560.0,4,1,1,New or Promising,Jaipur
+C00208,315,9,147414.5,2,5,5,At Risk,Delhi
+C00209,355,6,138167.0,1,5,5,At Risk,Delhi
+C00210,30,4,46221.0,5,4,4,Champions,Pune
+C00211,332,2,3125.5,1,2,1,Lost,Jaipur
+C00212,173,10,90158.0,3,5,5,Loyal,Bengaluru
+C00213,194,6,31666.5,3,5,3,Loyal,Delhi
+C00214,86,1,8409.0,4,1,2,New or Promising,Delhi
+C00215,481,6,97044.5,1,5,5,At Risk,Delhi
+C00216,126,1,918.0,3,1,1,Need Attention,Mumbai
+C00217,104,1,3452.5,4,1,1,New or Promising,Bengaluru
+C00218,20,1,10767.5,5,1,2,New or Promising,Chennai
+C00219,207,5,103657.0,3,4,5,Loyal,Mumbai
+C00220,296,1,8951.5,2,1,2,Need Attention,Hyderabad
+C00221,295,8,60987.0,2,5,4,At Risk,Jaipur
+C00222,381,5,36820.0,1,4,3,At Risk,Pune
+C00223,163,2,11006.0,3,2,2,Need Attention,Delhi
+C00224,249,9,56338.5,2,5,4,At Risk,Bengaluru
+C00225,131,10,100487.0,3,5,5,Loyal,Pune
+C00226,234,2,23833.5,2,2,3,Need Attention,Chennai
+C00227,102,3,106573.0,4,3,5,Loyal,Bengaluru
+C00228,311,2,63103.0,2,2,4,Need Attention,Hyderabad
+C00229,36,2,49719.0,5,2,4,New or Promising,Bengaluru
+C00230,28,9,135708.0,5,5,5,Champions,Kolkata
+C00231,297,4,48224.0,2,4,4,At Risk,Kolkata
+C00232,316,2,6438.0,2,2,1,Need Attention,Delhi
+C00233,480,2,4498.0,1,2,1,Lost,Kolkata
+C00234,72,2,64455.0,4,2,4,New or Promising,Chennai
+C00235,355,7,52649.0,1,5,4,At Risk,Chennai
+C00236,186,2,17071.0,3,2,2,Need Attention,Chennai
+C00237,164,1,1420.0,3,1,1,Need Attention,Bengaluru
+C00238,89,7,99515.5,4,5,5,Champions,Delhi
+C00239,120,1,11906.0,3,1,2,Need Attention,Bengaluru
+C00240,400,1,17865.0,1,1,2,Lost,Kolkata
+C00241,43,2,49521.0,5,2,4,New or Promising,Kolkata
+C00242,122,1,27840.0,3,1,3,Need Attention,Pune
+C00243,89,3,99731.0,4,3,5,Loyal,Chennai
+C00244,137,6,29024.0,3,5,3,Loyal,Jaipur
+C00245,66,2,17389.0,4,2,2,New or Promising,Pune
+C00246,283,2,32361.0,2,2,3,Need Attention,Mumbai
+C00247,401,1,60200.0,1,1,4,Lost,Pune
+C00248,286,1,24421.0,2,1,3,Need Attention,Hyderabad
+C00249,235,3,12927.0,2,3,2,At Risk,Hyderabad
+C00250,14,3,112451.5,5,3,5,Loyal,Kolkata
+C00251,227,1,11190.0,2,1,2,Need Attention,Jaipur
+C00252,77,1,551.0,4,1,1,New or Promising,Jaipur
+C00253,113,2,46663.0,4,2,4,New or Promising,Bengaluru
+C00254,280,1,5091.5,2,1,1,Need Attention,Pune
+C00255,53,3,33739.5,4,3,3,Loyal,Hyderabad
+C00256,229,3,102305.0,2,3,5,At Risk,Bengaluru
+C00257,484,1,5108.0,1,1,1,Lost,Pune
+C00258,199,2,54244.0,3,2,4,Need Attention,Pune
+C00259,254,1,30734.5,2,1,3,Need Attention,Hyderabad
+C00260,26,9,242715.0,5,5,5,Champions,Hyderabad
+C00261,70,1,3530.0,4,1,1,New or Promising,Pune
+C00262,26,4,83943.5,5,4,5,Champions,Chennai
+C00263,255,1,2852.0,2,1,1,Need Attention,Kolkata
+C00264,241,2,20464.0,2,2,3,Need Attention,Pune
+C00265,71,3,11076.0,4,3,2,Loyal,Delhi
+C00266,12,3,24571.0,5,3,3,Loyal,Jaipur
+C00267,240,3,14666.0,2,3,2,At Risk,Jaipur
+C00268,64,7,74952.0,4,5,4,Champions,Delhi
+C00269,201,1,62852.0,3,1,4,Need Attention,Hyderabad
+C00270,59,14,236696.0,4,5,5,Champions,Pune
+C00271,220,1,666.0,2,1,1,Need Attention,Delhi
+C00272,9,1,4628.0,5,1,1,New or Promising,Jaipur
+C00273,231,1,2169.0,2,1,1,Need Attention,Bengaluru
+C00274,195,5,57474.5,3,4,4,Loyal,Bengaluru
+C00275,65,5,40214.0,4,4,4,Champions,Delhi
+C00276,311,2,6728.0,2,2,1,Need Attention,Mumbai
+C00277,28,8,98304.5,5,5,5,Champions,Delhi
+C00278,50,5,19352.0,4,4,2,Champions,Chennai
+C00279,119,1,18182.0,3,1,2,Need Attention,Jaipur
+C00280,105,2,10308.0,4,2,2,New or Promising,Delhi
+C00281,491,2,36071.5,1,2,3,Lost,Chennai
+C00282,232,1,7481.0,2,1,2,Need Attention,Kolkata
+C00283,403,9,98040.0,1,5,5,At Risk,Kolkata
+C00284,146,6,66244.0,3,5,4,Loyal,Hyderabad
+C00285,116,5,91772.0,3,4,5,Loyal,Mumbai
+C00286,314,2,12975.5,2,2,2,Need Attention,Pune
+C00287,181,7,100648.5,3,5,5,Loyal,Hyderabad
+C00288,345,3,150768.5,1,3,5,At Risk,Kolkata
+C00289,9,7,126315.5,5,5,5,Champions,Chennai
+C00290,87,8,106256.0,4,5,5,Champions,Delhi
+C00291,67,6,95800.0,4,5,5,Champions,Kolkata
+C00292,404,4,25468.0,1,4,3,At Risk,Mumbai
+C00293,137,2,31962.5,3,2,3,Need Attention,Chennai
+C00294,18,9,153826.5,5,5,5,Champions,Hyderabad
+C00295,289,2,11786.0,2,2,2,Need Attention,Delhi
+C00296,15,2,119810.0,5,2,5,New or Promising,Chennai
+C00297,98,1,24153.5,4,1,3,New or Promising,Jaipur
+C00298,41,2,11240.5,5,2,2,New or Promising,Bengaluru
+C00299,44,1,41077.5,5,1,4,New or Promising,Chennai
+C00300,136,2,37553.5,3,2,3,Need Attention,Bengaluru
+C00301,95,5,33714.5,4,4,3,Champions,Bengaluru
+C00302,92,6,51547.0,4,5,4,Champions,Delhi
+C00303,434,6,33109.0,1,5,3,At Risk,Pune
+C00304,20,2,79068.0,5,2,5,New or Promising,Hyderabad
+C00305,508,1,1072.0,1,1,1,Lost,Hyderabad
+C00306,234,5,37759.0,2,4,3,At Risk,Jaipur
+C00307,243,1,22675.0,2,1,3,Need Attention,Hyderabad
+C00308,253,1,16180.0,2,1,2,Need Attention,Delhi
+C00309,93,1,1950.0,4,1,1,New or Promising,Pune
+C00310,9,4,21876.5,5,4,3,Champions,Chennai
+C00311,103,1,28738.0,4,1,3,New or Promising,Hyderabad
+C00312,1,2,95872.0,5,2,5,New or Promising,Mumbai
+C00313,169,1,11820.0,3,1,2,Need Attention,Pune
+C00314,243,2,50853.0,2,2,4,Need Attention,Jaipur
+C00315,180,3,9560.5,3,3,2,Loyal,Bengaluru
+C00316,27,1,11939.0,5,1,2,New or Promising,Kolkata
+C00317,373,1,3699.0,1,1,1,Lost,Hyderabad
+C00318,5,9,304878.0,5,5,5,Champions,Mumbai
+C00319,432,1,8634.0,1,1,2,Lost,Bengaluru
+C00320,313,6,64557.5,2,5,4,At Risk,Jaipur
+C00321,145,1,6127.0,3,1,1,Need Attention,Mumbai
+C00322,7,7,77200.5,5,5,5,Champions,Bengaluru
+C00323,406,2,80584.5,1,2,5,Lost,Mumbai
+C00324,459,2,25017.0,1,2,3,Lost,Pune
+C00325,54,1,5710.0,4,1,1,New or Promising,Hyderabad
+C00326,118,1,11628.0,3,1,2,Need Attention,Bengaluru
+C00327,319,1,3930.0,2,1,1,Need Attention,Delhi
+C00328,79,2,12089.0,4,2,2,New or Promising,Bengaluru
+C00329,353,2,17027.0,1,2,2,Lost,Bengaluru
+C00330,31,3,22394.0,5,3,3,Loyal,Delhi
+C00331,206,1,1248.0,3,1,1,Need Attention,Mumbai
+C00332,536,1,39792.0,1,1,3,Lost,Bengaluru
+C00333,215,11,74985.0,2,5,4,At Risk,Pune
+C00334,323,1,8336.0,1,1,2,Lost,Hyderabad
+C00335,321,1,24490.0,2,1,3,Need Attention,Kolkata
+C00336,275,4,25570.0,2,4,3,At Risk,Delhi
+C00337,213,3,32413.0,2,3,3,At Risk,Bengaluru
+C00338,214,1,5060.0,2,1,1,Need Attention,Delhi
+C00339,206,4,14794.5,3,4,2,Loyal,Delhi
+C00340,201,9,160310.0,3,5,5,Loyal,Delhi
+C00341,28,5,78154.5,5,4,5,Champions,Chennai
+C00342,99,2,51474.0,4,2,4,New or Promising,Jaipur
+C00343,210,3,113288.5,3,3,5,Loyal,Pune
+C00344,70,1,31463.0,4,1,3,New or Promising,Hyderabad
+C00345,370,1,7595.0,1,1,2,Lost,Bengaluru
+C00346,253,1,666.0,2,1,1,Need Attention,Jaipur
+C00347,97,4,40424.5,4,4,4,Champions,Pune
+C00348,53,2,8143.0,4,2,2,New or Promising,Hyderabad
+C00349,437,1,8860.0,1,1,2,Lost,Kolkata
+C00350,96,1,29529.0,4,1,3,New or Promising,Chennai
+C00351,11,1,8646.0,5,1,2,New or Promising,Delhi
+C00352,98,1,6943.0,4,1,1,New or Promising,Bengaluru
+C00353,99,1,10888.0,4,1,2,New or Promising,Jaipur
+C00354,226,1,8348.5,2,1,2,Need Attention,Kolkata
+C00355,74,8,119519.5,4,5,5,Champions,Delhi
+C00356,428,10,68697.0,1,5,4,At Risk,Bengaluru
+C00357,416,1,9630.0,1,1,2,Lost,Jaipur
+C00358,7,11,94584.0,5,5,5,Champions,Kolkata
+C00359,110,6,27781.5,4,5,3,Champions,Delhi
+C00360,258,6,124420.0,2,5,5,At Risk,Hyderabad
+C00361,285,1,2102.0,2,1,1,Need Attention,Delhi
+C00362,365,3,47547.0,1,3,4,At Risk,Mumbai
+C00363,469,3,50425.5,1,3,4,At Risk,Mumbai
+C00364,465,3,129961.0,1,3,5,At Risk,Hyderabad
+C00365,134,2,27978.0,3,2,3,Need Attention,Hyderabad
+C00366,140,6,66895.0,3,5,4,Loyal,Delhi
+C00367,16,2,24087.0,5,2,3,New or Promising,Pune
+C00368,468,8,82202.5,1,5,5,At Risk,Hyderabad
+C00369,9,3,21070.0,5,3,3,Loyal,Bengaluru
+C00370,243,1,3240.0,2,1,1,Need Attention,Hyderabad
+C00371,31,1,1968.0,5,1,1,New or Promising,Mumbai
+C00372,47,3,6044.0,5,3,1,Loyal,Pune
+C00373,400,2,42280.0,1,2,4,Lost,Chennai
+C00374,367,3,100900.5,1,3,5,At Risk,Jaipur
+C00375,94,4,6929.0,4,4,1,Champions,Jaipur
+C00376,86,2,32958.0,4,2,3,New or Promising,Mumbai
+C00377,195,1,1970.0,3,1,1,Need Attention,Mumbai
+C00378,345,2,47067.5,1,2,4,Lost,Chennai
+C00379,9,2,3936.5,5,2,1,New or Promising,Hyderabad
+C00380,411,3,63881.0,1,3,4,At Risk,Kolkata
+C00381,313,2,95701.0,2,2,5,Need Attention,Pune
+C00382,51,2,18040.0,4,2,2,New or Promising,Pune
+C00383,42,2,37121.0,5,2,3,New or Promising,Hyderabad
+C00384,94,2,19738.0,4,2,3,New or Promising,Mumbai
+C00385,49,1,416.0,4,1,1,New or Promising,Bengaluru
+C00386,70,1,3155.0,4,1,1,New or Promising,Hyderabad
+C00387,5,1,16640.0,5,1,2,New or Promising,Chennai
+C00388,291,4,51336.5,2,4,4,At Risk,Jaipur
+C00389,10,6,143105.0,5,5,5,Champions,Kolkata
+C00390,202,4,22051.0,3,4,3,Loyal,Chennai
+C00391,350,2,20731.0,1,2,3,Lost,Pune
+C00392,82,4,106686.0,4,4,5,Champions,Pune
+C00393,166,1,12753.0,3,1,2,Need Attention,Delhi
+C00394,202,3,67507.0,3,3,4,Loyal,Bengaluru
+C00395,187,1,41708.5,3,1,4,Need Attention,Pune
+C00396,444,1,9092.0,1,1,2,Lost,Kolkata
+C00397,427,5,78350.0,1,4,5,At Risk,Mumbai
+C00398,63,1,13485.5,4,1,2,New or Promising,Chennai
+C00399,5,17,207998.0,5,5,5,Champions,Pune
+C00400,208,1,11951.0,3,1,2,Need Attention,Kolkata
+C00401,74,9,106631.5,4,5,5,Champions,Jaipur
+C00402,104,2,12003.0,4,2,2,New or Promising,Bengaluru
+C00403,165,1,26430.0,3,1,3,Need Attention,Mumbai
+C00404,5,4,98179.5,5,4,5,Champions,Mumbai
+C00405,180,1,4701.0,3,1,1,Need Attention,Jaipur
+C00406,95,1,1680.0,4,1,1,New or Promising,Mumbai
+C00407,374,1,10278.0,1,1,2,Lost,Bengaluru
+C00408,53,3,5022.0,4,3,1,Loyal,Chennai
+C00409,351,5,103156.0,1,4,5,At Risk,Bengaluru
+C00410,263,3,12960.0,2,3,2,At Risk,Delhi
+C00411,274,2,55912.0,2,2,4,Need Attention,Mumbai
+C00412,291,1,1160.0,2,1,1,Need Attention,Bengaluru
+C00413,353,1,6420.0,1,1,1,Lost,Jaipur
+C00414,50,4,45586.0,4,4,4,Champions,Pune
+C00415,51,3,18610.0,4,3,2,Loyal,Mumbai
+C00416,12,5,50395.0,5,4,4,Champions,Bengaluru
+C00417,213,1,2035.0,2,1,1,Need Attention,Jaipur
+C00418,44,5,63331.5,5,4,4,Champions,Bengaluru
+C00419,50,2,16150.0,4,2,2,New or Promising,Bengaluru
+C00420,280,1,3720.0,2,1,1,Need Attention,Mumbai
+C00421,249,1,10594.0,2,1,2,Need Attention,Delhi
+C00422,266,3,47482.0,2,3,4,At Risk,Hyderabad
+C00423,322,1,2815.0,2,1,1,Need Attention,Jaipur
+C00424,165,5,58793.5,3,4,4,Loyal,Kolkata
+C00425,462,1,44554.0,1,1,4,Lost,Pune
+C00426,256,2,52096.0,2,2,4,Need Attention,Bengaluru
+C00427,124,1,5349.0,3,1,1,Need Attention,Pune
+C00428,258,6,126702.5,2,5,5,At Risk,Chennai
+C00429,131,2,27200.0,3,2,3,Need Attention,Pune
+C00430,41,6,38328.0,5,5,3,Champions,Jaipur
+C00431,2,3,71240.0,5,3,4,Loyal,Jaipur
+C00432,169,2,16808.0,3,2,2,Need Attention,Chennai
+C00433,189,10,195675.5,3,5,5,Loyal,Pune
+C00434,44,3,29726.0,5,3,3,Loyal,Bengaluru
+C00435,446,5,42132.5,1,4,4,At Risk,Pune
+C00436,104,4,22633.5,4,4,3,Champions,Kolkata
+C00437,180,1,29217.0,3,1,3,Need Attention,Mumbai
+C00438,55,1,5120.0,4,1,1,New or Promising,Jaipur
+C00439,59,2,7038.0,4,2,1,New or Promising,Delhi
+C00440,211,2,66666.0,3,2,4,Need Attention,Pune
+C00441,192,2,38823.5,3,2,3,Need Attention,Bengaluru
+C00442,100,4,59428.5,4,4,4,Champions,Bengaluru
+C00443,378,1,10280.0,1,1,2,Lost,Hyderabad
+C00444,113,1,5680.0,4,1,1,New or Promising,Chennai
+C00445,366,4,53149.0,1,4,4,At Risk,Chennai
+C00446,403,1,3734.0,1,1,1,Lost,Bengaluru
+C00447,438,6,44289.5,1,5,4,At Risk,Chennai
+C00448,287,2,30834.0,2,2,3,Need Attention,Jaipur
+C00449,253,1,5100.0,2,1,1,Need Attention,Pune
+C00450,351,1,39310.0,1,1,3,Lost,Delhi
+C00451,134,5,34142.0,3,4,3,Loyal,Chennai
+C00452,25,4,32052.5,5,4,3,Champions,Kolkata
+C00453,272,7,103721.5,2,5,5,At Risk,Chennai
+C00454,149,3,51403.0,3,3,4,Loyal,Bengaluru
+C00455,9,7,46050.0,5,5,4,Champions,Bengaluru
+C00456,60,1,73040.0,4,1,4,New or Promising,Mumbai
+C00457,237,4,95044.0,2,4,5,At Risk,Pune
+C00458,290,4,37848.0,2,4,3,At Risk,Kolkata
+C00459,389,2,33942.0,1,2,3,Lost,Hyderabad
+C00460,228,1,17663.0,2,1,2,Need Attention,Kolkata
+C00461,267,1,6449.5,2,1,1,Need Attention,Chennai
+C00462,185,1,11488.0,3,1,2,Need Attention,Delhi
+C00463,401,3,6702.0,1,3,1,At Risk,Delhi
+C00464,251,1,72128.0,2,1,4,Need Attention,Bengaluru
+C00465,17,2,9678.0,5,2,2,New or Promising,Pune
+C00466,375,2,63138.0,1,2,4,Lost,Delhi
+C00467,225,1,494.0,2,1,1,Need Attention,Chennai
+C00468,53,1,3020.0,4,1,1,New or Promising,Pune
+C00469,315,1,8373.0,2,1,2,Need Attention,Jaipur
+C00470,46,2,32457.0,5,2,3,New or Promising,Jaipur
+C00471,60,2,65437.5,4,2,4,New or Promising,Mumbai
+C00472,151,3,7829.0,3,3,2,Loyal,Bengaluru
+C00473,89,1,11789.5,4,1,2,New or Promising,Delhi
+C00474,129,5,137375.5,3,4,5,Loyal,Bengaluru
+C00475,375,4,87375.5,1,4,5,At Risk,Hyderabad
+C00476,458,1,2772.0,1,1,1,Lost,Delhi
+C00477,81,1,2300.0,4,1,1,New or Promising,Kolkata
+C00478,347,1,6860.0,1,1,1,Lost,Delhi
+C00479,21,1,77164.0,5,1,5,New or Promising,Hyderabad
+C00480,264,3,16052.0,2,3,2,At Risk,Delhi
+C00481,52,7,117758.0,4,5,5,Champions,Delhi
+C00482,2,3,35036.0,5,3,3,Loyal,Pune
+C00483,517,2,14802.5,1,2,2,Lost,Bengaluru
+C00484,280,2,20428.5,2,2,3,Need Attention,Mumbai
+C00485,392,2,81835.0,1,2,5,Lost,Mumbai
+C00486,244,1,6090.0,2,1,1,Need Attention,Hyderabad
+C00487,211,6,70659.0,3,5,4,Loyal,Delhi
+C00488,370,2,63877.5,1,2,4,Lost,Bengaluru
+C00489,168,2,34026.0,3,2,3,Need Attention,Jaipur
+C00490,154,3,60787.0,3,3,4,Loyal,Chennai
+C00491,505,2,63120.0,1,2,4,Lost,Jaipur
+C00492,9,8,82921.0,5,5,5,Champions,Chennai
+C00493,361,1,14451.0,1,1,2,Lost,Mumbai
+C00494,43,2,14455.5,5,2,2,New or Promising,Bengaluru
+C00495,359,1,2565.0,1,1,1,Lost,Pune
+C00496,337,2,34093.0,1,2,3,Lost,Bengaluru
+C00497,71,1,2245.5,4,1,1,New or Promising,Delhi
+C00498,173,8,93451.5,3,5,5,Loyal,Jaipur
+C00499,194,7,113691.5,3,5,5,Loyal,Delhi
+C00500,395,4,53217.0,1,4,4,At Risk,Jaipur
+C00501,237,1,19674.0,2,1,2,Need Attention,Kolkata
+C00502,256,2,44277.0,2,2,4,Need Attention,Hyderabad
+C00503,22,3,96238.5,5,3,5,Loyal,Delhi
+C00504,158,4,15168.0,3,4,2,Loyal,Hyderabad
+C00505,17,1,28133.0,5,1,3,New or Promising,Mumbai
+C00506,31,2,8689.0,5,2,2,New or Promising,Chennai
+C00507,178,4,17385.5,3,4,2,Loyal,Bengaluru
+C00508,246,1,5876.0,2,1,1,Need Attention,Chennai
+C00509,324,2,30041.5,1,2,3,Lost,Mumbai
+C00510,6,9,102591.5,5,5,5,Champions,Jaipur
+C00511,452,1,7072.0,1,1,1,Lost,Mumbai
+C00512,59,6,64025.0,4,5,4,Champions,Hyderabad
+C00513,147,12,304443.5,3,5,5,Loyal,Delhi
+C00514,342,3,44078.0,1,3,4,At Risk,Bengaluru
+C00515,180,1,4632.0,3,1,1,Need Attention,Pune
+C00516,295,1,2374.5,2,1,1,Need Attention,Jaipur
+C00517,179,7,137172.0,3,5,5,Loyal,Bengaluru
+C00518,158,2,33017.0,3,2,3,Need Attention,Pune
+C00519,246,5,114677.5,2,4,5,At Risk,Bengaluru
+C00520,29,4,53464.0,5,4,4,Champions,Mumbai
+C00521,9,1,2594.0,5,1,1,New or Promising,Pune
+C00522,220,1,1450.0,2,1,1,Need Attention,Chennai
+C00523,7,8,177648.5,5,5,5,Champions,Pune
+C00524,375,2,3721.5,1,2,1,Lost,Kolkata
+C00525,202,4,40994.5,3,4,4,Loyal,Mumbai
+C00526,61,6,133972.0,4,5,5,Champions,Chennai
+C00527,452,14,188597.5,1,5,5,At Risk,Hyderabad
+C00528,368,2,14813.0,1,2,2,Lost,Bengaluru
+C00529,204,3,44805.0,3,3,4,Loyal,Hyderabad
+C00530,244,1,23265.5,2,1,3,Need Attention,Bengaluru
+C00531,45,6,64459.5,5,5,4,Champions,Kolkata
+C00532,89,8,30186.0,4,5,3,Champions,Pune
+C00533,72,4,44194.5,4,4,4,Champions,Jaipur
+C00534,91,5,65877.5,4,4,4,Champions,Chennai
+C00535,155,1,27670.0,3,1,3,Need Attention,Bengaluru
+C00536,58,1,14401.5,4,1,2,New or Promising,Delhi
+C00537,11,2,11156.5,5,2,2,New or Promising,Hyderabad
+C00538,171,6,101131.0,3,5,5,Loyal,Bengaluru
+C00539,66,2,22656.0,4,2,3,New or Promising,Chennai
+C00540,262,1,8389.5,2,1,2,Need Attention,Pune
+C00541,371,1,920.0,1,1,1,Lost,Chennai
+C00542,75,5,29576.5,4,4,3,Champions,Delhi
+C00543,84,3,59127.0,4,3,4,Loyal,Bengaluru
+C00544,371,1,4859.0,1,1,1,Lost,Hyderabad
+C00545,234,4,46551.0,2,4,4,At Risk,Pune
+C00546,59,12,142058.0,4,5,5,Champions,Chennai
+C00547,333,2,11197.5,1,2,2,Lost,Kolkata
+C00548,16,4,44140.0,5,4,4,Champions,Bengaluru
+C00549,83,3,45500.5,4,3,4,Loyal,Delhi
+C00550,288,9,125264.0,2,5,5,At Risk,Pune
+C00551,395,6,214353.5,1,5,5,At Risk,Kolkata
+C00552,381,3,44126.0,1,3,4,At Risk,Delhi
+C00553,448,1,3794.0,1,1,1,Lost,Chennai
+C00554,159,6,74493.0,3,5,4,Loyal,Jaipur
+C00555,73,6,40214.0,4,5,4,Champions,Kolkata
+C00556,385,5,26987.5,1,4,3,At Risk,Kolkata
+C00557,241,1,1890.0,2,1,1,Need Attention,Hyderabad
+C00558,86,6,79459.0,4,5,5,Champions,Jaipur
+C00559,209,6,44649.0,3,5,4,Loyal,Mumbai
+C00560,216,4,52193.0,2,4,4,At Risk,Chennai
+C00561,426,1,3301.0,1,1,1,Lost,Hyderabad
+C00562,26,4,59271.5,5,4,4,Champions,Hyderabad
+C00563,260,9,107958.0,2,5,5,At Risk,Mumbai
+C00564,244,1,480.0,2,1,1,Need Attention,Bengaluru
+C00565,102,2,14681.0,4,2,2,New or Promising,Jaipur
+C00566,28,2,46362.0,5,2,4,New or Promising,Delhi
+C00567,163,1,2217.0,3,1,1,Need Attention,Pune
+C00568,164,5,39941.0,3,4,3,Loyal,Chennai
+C00569,448,2,26040.0,1,2,3,Lost,Kolkata
+C00570,480,5,81158.0,1,4,5,At Risk,Bengaluru
+C00571,332,4,55701.0,1,4,4,At Risk,Delhi
+C00572,132,1,26050.0,3,1,3,Need Attention,Kolkata
+C00573,167,6,101243.5,3,5,5,Loyal,Chennai
+C00574,142,3,57162.5,3,3,4,Loyal,Mumbai
+C00575,406,1,110872.0,1,1,5,Lost,Bengaluru
+C00576,9,4,71921.0,5,4,4,Champions,Delhi
+C00577,168,1,49028.0,3,1,4,Need Attention,Chennai
+C00578,247,1,2310.0,2,1,1,Need Attention,Kolkata
+C00579,113,1,2990.0,4,1,1,New or Promising,Chennai
+C00580,34,3,11292.0,5,3,2,Loyal,Jaipur
+C00581,384,2,12626.0,1,2,2,Lost,Pune
+C00582,266,5,123952.5,2,4,5,At Risk,Hyderabad
+C00583,34,5,123954.5,5,4,5,Champions,Kolkata
+C00584,14,11,201653.0,5,5,5,Champions,Kolkata
+C00585,259,1,7998.0,2,1,2,Need Attention,Mumbai
+C00586,31,3,78975.5,5,3,5,Loyal,Pune
+C00587,375,11,212760.5,1,5,5,At Risk,Pune
+C00588,137,1,15774.0,3,1,2,Need Attention,Kolkata
+C00589,209,4,60780.0,3,4,4,Loyal,Pune
+C00590,29,10,146210.0,5,5,5,Champions,Chennai
+C00591,407,8,118442.5,1,5,5,At Risk,Hyderabad
+C00592,321,2,99558.5,2,2,5,Need Attention,Chennai
+C00593,286,2,14686.0,2,2,2,Need Attention,Kolkata
+C00594,200,3,20917.5,3,3,3,Loyal,Pune
+C00595,83,2,39950.0,4,2,3,New or Promising,Jaipur
+C00596,105,1,10350.0,4,1,2,New or Promising,Kolkata
+C00597,127,1,24652.0,3,1,3,Need Attention,Jaipur
+C00598,170,1,9718.5,3,1,2,Need Attention,Jaipur
+C00599,227,1,15396.0,2,1,2,Need Attention,Hyderabad
+C00600,319,1,6399.0,2,1,1,Need Attention,Jaipur
+C00601,124,4,13206.0,3,4,2,Loyal,Jaipur
+C00602,474,5,74609.0,1,4,4,At Risk,Pune
+C00603,397,1,11360.0,1,1,2,Lost,Kolkata
+C00604,65,4,35239.0,4,4,3,Champions,Jaipur
+C00605,74,1,9210.0,4,1,2,New or Promising,Kolkata
+C00606,248,1,3276.0,2,1,1,Need Attention,Delhi
+C00607,325,1,2713.0,1,1,1,Lost,Mumbai
+C00608,215,4,71389.0,2,4,4,At Risk,Delhi
+C00609,24,4,41730.5,5,4,4,Champions,Kolkata
+C00610,420,1,21640.0,1,1,3,Lost,Bengaluru
+C00611,1,2,29714.0,5,2,3,New or Promising,Jaipur
+C00612,213,7,111926.0,2,5,5,At Risk,Delhi
+C00613,86,4,9393.0,4,4,2,Champions,Pune
+C00614,515,1,280.0,1,1,1,Lost,Chennai
+C00615,178,8,241351.5,3,5,5,Loyal,Chennai
+C00616,160,1,16066.0,3,1,2,Need Attention,Mumbai
+C00617,144,1,1197.0,3,1,1,Need Attention,Kolkata
+C00618,317,4,93516.0,2,4,5,At Risk,Jaipur
+C00619,423,2,95460.5,1,2,5,Lost,Jaipur
+C00620,3,6,71580.5,5,5,4,Champions,Delhi
+C00621,159,1,72670.0,3,1,4,Need Attention,Pune
+C00622,49,3,39437.5,4,3,3,Loyal,Kolkata
+C00623,258,5,114580.5,2,4,5,At Risk,Kolkata
+C00624,289,2,9670.0,2,2,2,Need Attention,Delhi
+C00625,319,2,41544.0,2,2,4,Need Attention,Mumbai
+C00626,263,1,1950.0,2,1,1,Need Attention,Jaipur
+C00627,22,11,317759.5,5,5,5,Champions,Delhi
+C00628,75,2,38154.5,4,2,3,New or Promising,Bengaluru
+C00629,28,3,112975.5,5,3,5,Loyal,Hyderabad
+C00630,168,1,3610.0,3,1,1,Need Attention,Bengaluru
+C00631,46,1,5234.5,5,1,1,New or Promising,Pune
+C00632,194,5,36750.0,3,4,3,Loyal,Bengaluru
+C00633,174,9,143454.5,3,5,5,Loyal,Jaipur
+C00634,121,3,20238.0,3,3,3,Loyal,Pune
+C00635,24,5,15443.0,5,4,2,Champions,Bengaluru
+C00636,37,3,26536.0,5,3,3,Loyal,Kolkata
+C00637,45,1,12970.0,5,1,2,New or Promising,Chennai
+C00638,32,7,162688.0,5,5,5,Champions,Pune
+C00639,403,1,40129.0,1,1,3,Lost,Bengaluru
+C00640,238,6,120302.0,2,5,5,At Risk,Mumbai
+C00641,27,3,86296.0,5,3,5,Loyal,Hyderabad
+C00642,80,5,94340.0,4,4,5,Champions,Bengaluru
+C00643,37,3,8079.0,5,3,2,Loyal,Delhi
+C00644,372,2,3110.0,1,2,1,Lost,Hyderabad
+C00645,364,1,448.0,1,1,1,Lost,Mumbai
+C00646,248,2,17709.0,2,2,2,Need Attention,Bengaluru
+C00647,157,2,14160.5,3,2,2,Need Attention,Delhi
+C00648,204,1,1850.0,3,1,1,Need Attention,Jaipur
+C00649,3,3,53911.0,5,3,4,Loyal,Chennai
+C00650,237,8,97840.0,2,5,5,At Risk,Pune
+C00651,269,2,4002.0,2,2,1,Need Attention,Mumbai
+C00652,346,1,2000.0,1,1,1,Lost,Pune
+C00653,259,2,31083.0,2,2,3,Need Attention,Chennai
+C00654,257,2,47618.0,2,2,4,Need Attention,Mumbai
+C00655,268,4,14800.0,2,4,2,At Risk,Hyderabad
+C00656,5,1,5660.0,5,1,1,New or Promising,Chennai
+C00657,51,7,155097.0,4,5,5,Champions,Pune
+C00658,135,4,29839.0,3,4,3,Loyal,Mumbai
+C00659,125,2,17268.5,3,2,2,Need Attention,Jaipur
+C00660,347,2,35543.0,1,2,3,Lost,Bengaluru
+C00661,406,1,7668.0,1,1,2,Lost,Pune
+C00662,251,1,23781.0,2,1,3,Need Attention,Kolkata
+C00663,376,4,75565.0,1,4,4,At Risk,Kolkata
+C00664,56,1,6456.0,4,1,1,New or Promising,Mumbai
+C00665,54,3,38463.0,4,3,3,Loyal,Bengaluru
+C00666,268,1,900.0,2,1,1,Need Attention,Pune
+C00667,439,1,11462.0,1,1,2,Lost,Bengaluru
+C00668,146,1,1070.0,3,1,1,Need Attention,Mumbai
+C00669,60,4,5882.0,4,4,1,Champions,Kolkata
+C00670,429,2,75765.0,1,2,4,Lost,Kolkata
+C00671,321,1,2730.0,2,1,1,Need Attention,Mumbai
+C00672,471,2,59954.0,1,2,4,Lost,Mumbai
+C00673,95,4,64797.5,4,4,4,Champions,Hyderabad
+C00674,82,1,2403.0,4,1,1,New or Promising,Jaipur
+C00675,84,1,9780.5,4,1,2,New or Promising,Bengaluru
+C00676,401,5,60902.0,1,4,4,At Risk,Delhi
+C00677,128,2,85526.0,3,2,5,Need Attention,Pune
+C00678,222,1,22510.0,2,1,3,Need Attention,Mumbai
+C00679,94,2,25153.0,4,2,3,New or Promising,Hyderabad
+C00680,17,1,2127.0,5,1,1,New or Promising,Pune
+C00681,251,5,22843.5,2,4,3,At Risk,Bengaluru
+C00682,298,2,17946.0,2,2,2,Need Attention,Bengaluru
+C00683,253,1,16308.0,2,1,2,Need Attention,Hyderabad
+C00684,327,1,1827.0,1,1,1,Lost,Mumbai
+C00685,424,1,570.0,1,1,1,Lost,Mumbai
+C00686,6,3,80975.0,5,3,5,Loyal,Mumbai
+C00687,116,2,41836.0,3,2,4,Need Attention,Jaipur
+C00688,426,2,17340.0,1,2,2,Lost,Chennai
+C00689,288,1,33658.0,2,1,3,Need Attention,Hyderabad
+C00690,30,5,28160.5,5,4,3,Champions,Bengaluru
+C00691,1,5,149082.0,5,4,5,Champions,Chennai
+C00692,275,3,32545.5,2,3,3,At Risk,Jaipur
+C00693,33,3,45589.0,5,3,4,Loyal,Kolkata
+C00694,465,3,51556.5,1,3,4,At Risk,Pune
+C00695,202,3,60124.0,3,3,4,Loyal,Jaipur
+C00696,397,3,102775.5,1,3,5,At Risk,Hyderabad
+C00697,402,3,70657.5,1,3,4,At Risk,Jaipur
+C00698,158,4,74873.5,3,4,4,Loyal,Pune
+C00699,492,1,34161.0,1,1,3,Lost,Pune
+C00700,8,5,34921.0,5,4,3,Champions,Mumbai
+C00701,204,1,11160.0,3,1,2,Need Attention,Hyderabad
+C00702,43,4,68666.0,5,4,4,Champions,Hyderabad
+C00703,180,3,45694.0,3,3,4,Loyal,Delhi
+C00704,140,2,48768.5,3,2,4,Need Attention,Kolkata
+C00705,316,4,91923.5,2,4,5,At Risk,Bengaluru
+C00706,21,1,3698.0,5,1,1,New or Promising,Jaipur
+C00707,18,2,15815.0,5,2,2,New or Promising,Mumbai
+C00708,145,3,85925.0,3,3,5,Loyal,Mumbai
+C00709,222,8,132760.5,2,5,5,At Risk,Pune
+C00710,344,3,17417.0,1,3,2,At Risk,Bengaluru
+C00711,41,2,40429.5,5,2,4,New or Promising,Pune
+C00712,178,13,241317.5,3,5,5,Loyal,Kolkata
+C00713,2,4,36720.0,5,4,3,Champions,Mumbai
+C00714,58,2,3557.0,4,2,1,New or Promising,Bengaluru
+C00715,77,6,45437.0,4,5,4,Champions,Delhi
+C00716,270,2,4113.5,2,2,1,Need Attention,Bengaluru
+C00717,18,4,70149.5,5,4,4,Champions,Hyderabad
+C00718,36,2,4530.0,5,2,1,New or Promising,Delhi
+C00719,215,4,21832.0,2,4,3,At Risk,Kolkata
+C00720,2,2,11374.0,5,2,2,New or Promising,Kolkata
+C00721,361,3,42816.0,1,3,4,At Risk,Delhi
+C00722,332,6,119250.0,1,5,5,At Risk,Delhi
+C00723,11,12,108475.0,5,5,5,Champions,Hyderabad
+C00724,27,4,89985.0,5,4,5,Champions,Pune
+C00725,47,3,31268.0,5,3,3,Loyal,Bengaluru
+C00726,156,2,21118.0,3,2,3,Need Attention,Delhi
+C00727,348,3,38061.5,1,3,3,At Risk,Hyderabad
+C00728,55,10,53139.5,4,5,4,Champions,Bengaluru
+C00729,155,2,57159.0,3,2,4,Need Attention,Kolkata
+C00730,149,8,60400.5,3,5,4,Loyal,Jaipur
+C00731,21,4,25625.0,5,4,3,Champions,Kolkata
+C00732,51,4,94622.5,4,4,5,Champions,Delhi
+C00733,227,1,460.0,2,1,1,Need Attention,Chennai
+C00734,254,5,32483.0,2,4,3,At Risk,Kolkata
+C00735,108,6,81137.5,4,5,5,Champions,Mumbai
+C00736,54,9,218660.0,4,5,5,Champions,Mumbai
+C00737,73,1,3385.0,4,1,1,New or Promising,Jaipur
+C00738,372,1,19608.0,1,1,2,Lost,Kolkata
+C00739,276,2,28340.0,2,2,3,Need Attention,Delhi
+C00740,196,4,37904.5,3,4,3,Loyal,Bengaluru
+C00741,3,1,1006.0,5,1,1,New or Promising,Delhi
+C00742,49,1,1800.0,4,1,1,New or Promising,Chennai
+C00743,51,2,42710.0,4,2,4,New or Promising,Delhi
+C00744,76,4,27082.5,4,4,3,Champions,Kolkata
+C00745,148,1,3348.0,3,1,1,Need Attention,Hyderabad
+C00746,368,1,4845.0,1,1,1,Lost,Delhi
+C00747,162,6,52948.5,3,5,4,Loyal,Jaipur
+C00748,11,2,15858.5,5,2,2,New or Promising,Hyderabad
+C00749,61,1,4645.5,4,1,1,New or Promising,Kolkata
+C00750,39,10,166967.5,5,5,5,Champions,Jaipur
+C00751,377,1,1554.5,1,1,1,Lost,Hyderabad
+C00752,3,5,42671.0,5,4,4,Champions,Bengaluru
+C00753,37,1,15110.0,5,1,2,New or Promising,Jaipur
+C00754,445,2,20975.0,1,2,3,Lost,Chennai
+C00755,238,2,21099.0,2,2,3,Need Attention,Mumbai
+C00756,57,1,3350.0,4,1,1,New or Promising,Jaipur
+C00757,367,1,3794.0,1,1,1,Lost,Bengaluru
+C00758,18,5,110927.0,5,4,5,Champions,Pune
+C00759,204,3,39120.0,3,3,3,Loyal,Delhi
+C00760,27,2,5700.0,5,2,1,New or Promising,Jaipur
+C00761,265,1,68410.0,2,1,4,Need Attention,Kolkata
+C00762,84,5,37376.5,4,4,3,Champions,Chennai
+C00763,118,5,19418.5,3,4,2,Loyal,Chennai
+C00765,190,5,36437.0,3,4,3,Loyal,Hyderabad
+C00766,18,1,9822.0,5,1,2,New or Promising,Delhi
+C00767,161,1,3200.0,3,1,1,Need Attention,Mumbai
+C00768,437,2,11285.0,1,2,2,Lost,Jaipur
+C00769,158,4,38004.0,3,4,3,Loyal,Pune
+C00770,121,3,48500.5,3,3,4,Loyal,Hyderabad
+C00771,148,2,30826.0,3,2,3,Need Attention,Delhi
+C00772,58,4,23564.0,4,4,3,Champions,Chennai
+C00773,101,1,5361.0,4,1,1,New or Promising,Jaipur
+C00774,242,6,46537.5,2,5,4,At Risk,Chennai
+C00775,15,5,70474.5,5,4,4,Champions,Delhi
+C00776,246,1,6214.0,2,1,1,Need Attention,Bengaluru
+C00777,79,8,111823.0,4,5,5,Champions,Delhi
+C00778,245,1,2934.0,2,1,1,Need Attention,Jaipur
+C00779,302,1,16499.0,2,1,2,Need Attention,Mumbai
+C00780,64,1,5510.0,4,1,1,New or Promising,Pune
+C00781,138,1,15025.5,3,1,2,Need Attention,Delhi
+C00782,33,1,12278.5,5,1,2,New or Promising,Chennai
+C00783,236,2,10788.0,2,2,2,Need Attention,Jaipur
+C00784,434,1,17530.0,1,1,2,Lost,Mumbai
+C00785,230,3,61971.5,2,3,4,At Risk,Pune
+C00786,117,1,2817.0,3,1,1,Need Attention,Pune
+C00787,361,1,12540.0,1,1,2,Lost,Delhi
+C00788,20,1,24142.0,5,1,3,New or Promising,Pune
+C00789,273,8,229167.5,2,5,5,At Risk,Mumbai
+C00790,185,2,16341.0,3,2,2,Need Attention,Jaipur
+C00791,333,3,82364.5,1,3,5,At Risk,Pune
+C00792,439,1,5831.0,1,1,1,Lost,Chennai
+C00793,186,6,53950.5,3,5,4,Loyal,Delhi
+C00794,159,3,100498.0,3,3,5,Loyal,Bengaluru
+C00795,30,12,95937.0,5,5,5,Champions,Hyderabad
+C00796,65,2,13808.5,4,2,2,New or Promising,Pune
+C00797,361,2,72808.0,1,2,4,Lost,Hyderabad
+C00798,483,1,7151.0,1,1,2,Lost,Mumbai
+C00799,59,1,12050.0,4,1,2,New or Promising,Mumbai
+C00800,62,3,77949.5,4,3,5,Loyal,Mumbai
+C00801,45,1,35802.0,5,1,3,New or Promising,Delhi
+C00802,79,3,76402.0,4,3,5,Loyal,Chennai
+C00803,402,6,66914.0,1,5,4,At Risk,Mumbai
+C00804,233,4,91392.5,2,4,5,At Risk,Pune
+C00805,12,1,3213.0,5,1,1,New or Promising,Chennai
+C00806,84,1,2987.0,4,1,1,New or Promising,Jaipur
+C00807,97,1,42470.0,4,1,4,New or Promising,Pune
+C00808,19,2,23890.0,5,2,3,New or Promising,Delhi
+C00809,166,2,33846.0,3,2,3,Need Attention,Delhi
+C00810,166,1,11180.0,3,1,2,Need Attention,Jaipur
+C00811,319,1,16810.0,2,1,2,Need Attention,Delhi
+C00812,283,1,13316.0,2,1,2,Need Attention,Hyderabad
+C00813,99,13,174967.5,4,5,5,Champions,Mumbai
+C00814,386,3,52015.5,1,3,4,At Risk,Delhi
+C00815,23,3,95498.0,5,3,5,Loyal,Hyderabad
+C00816,133,1,35400.0,3,1,3,Need Attention,Hyderabad
+C00817,281,3,37993.5,2,3,3,At Risk,Jaipur
+C00818,119,4,113561.5,3,4,5,Loyal,Chennai
+C00819,8,11,156085.5,5,5,5,Champions,Chennai
+C00820,149,2,17753.5,3,2,2,Need Attention,Bengaluru
+C00821,228,2,65056.0,2,2,4,Need Attention,Chennai
+C00822,215,9,120852.0,2,5,5,At Risk,Bengaluru
+C00823,104,1,5740.0,4,1,1,New or Promising,Pune
+C00824,243,1,6900.0,2,1,1,Need Attention,Kolkata
+C00825,285,6,136680.0,2,5,5,At Risk,Chennai
+C00826,154,5,36233.0,3,4,3,Loyal,Hyderabad
+C00827,25,8,91564.5,5,5,5,Champions,Hyderabad
+C00828,187,3,28459.0,3,3,3,Loyal,Jaipur
+C00829,50,2,14981.0,4,3,2,Loyal,Delhi
+C00830,189,3,46282.0,3,3,4,Loyal,Bengaluru
+C00831,262,8,109695.0,2,5,5,At Risk,Mumbai
+C00832,5,1,5729.0,5,1,1,New or Promising,Delhi
+C00833,307,2,8326.5,2,3,2,At Risk,Jaipur
+C00834,42,9,74521.5,5,5,4,Champions,Hyderabad
+C00835,243,1,1210.0,2,1,1,Need Attention,Delhi
+C00836,65,2,13975.0,4,3,2,Loyal,Pune
+C00837,430,7,103662.5,1,5,5,At Risk,Mumbai
+C00838,52,2,26166.5,4,3,3,Loyal,Bengaluru
+C00839,112,2,59207.5,4,3,4,Loyal,Pune
+C00840,122,1,1871.5,3,1,1,Need Attention,Mumbai
+C00841,50,6,98504.5,4,5,5,Champions,Kolkata
+C00842,476,5,77589.0,1,4,5,At Risk,Chennai
+C00843,17,3,79459.0,5,3,5,Loyal,Kolkata
+C00844,384,4,44903.0,1,4,4,At Risk,Kolkata
+C00845,2,3,13088.0,5,3,2,Loyal,Kolkata
+C00846,119,6,94098.5,3,5,5,Loyal,Chennai
+C00847,84,3,7125.0,4,3,1,Loyal,Delhi
+C00848,445,1,59137.0,1,1,4,Lost,Chennai
+C00849,138,1,10630.0,3,1,2,Need Attention,Pune
+C00850,148,1,2952.0,3,1,1,Need Attention,Hyderabad
+C00851,152,1,61751.0,3,1,4,Need Attention,Bengaluru
+C00852,21,6,182240.5,5,5,5,Champions,Pune
+C00853,3,10,132298.5,5,5,5,Champions,Chennai
+C00854,215,11,105172.5,2,5,5,At Risk,Kolkata
+C00855,108,10,165303.5,4,5,5,Champions,Bengaluru
+C00856,322,6,20550.0,2,5,3,At Risk,Delhi
+C00857,119,3,31037.0,3,3,3,Loyal,Chennai
+C00858,110,2,30267.0,4,3,3,Loyal,Jaipur
+C00859,23,2,4388.0,5,3,1,Loyal,Jaipur
+C00860,4,3,32374.0,5,3,3,Loyal,Hyderabad
+C00861,3,1,8890.0,5,1,2,New or Promising,Chennai
+C00862,108,3,20479.0,4,3,3,Loyal,Hyderabad
+C00863,89,1,8294.0,4,1,2,New or Promising,Pune
+C00864,73,4,19369.0,4,4,2,Champions,Hyderabad
+C00865,216,1,10793.0,2,1,2,Need Attention,Pune
+C00866,103,1,1520.0,4,1,1,New or Promising,Pune
+C00867,232,1,9120.0,2,1,2,Need Attention,Delhi
+C00868,399,1,9441.0,1,1,2,Lost,Hyderabad
+C00869,258,6,31944.0,2,5,3,At Risk,Delhi
+C00870,18,2,54372.0,5,3,4,Loyal,Chennai
+C00871,438,1,86823.0,1,1,5,Lost,Delhi
+C00872,379,1,11592.5,1,1,2,Lost,Bengaluru
+C00873,31,7,23791.5,5,5,3,Champions,Jaipur
+C00874,334,1,1600.0,1,1,1,Lost,Bengaluru
+C00875,165,1,23825.0,3,1,3,Need Attention,Jaipur
+C00876,50,8,59267.5,4,5,4,Champions,Chennai
+C00877,117,3,10133.0,3,3,2,Loyal,Delhi
+C00878,266,5,60741.0,2,4,4,At Risk,Delhi
+C00879,133,6,112086.5,3,5,5,Loyal,Bengaluru
+C00880,27,6,69495.5,5,5,4,Champions,Delhi
+C00881,4,3,84807.0,5,3,5,Loyal,Kolkata
+C00882,240,2,41046.5,2,3,4,At Risk,Pune
+C00883,25,2,16289.0,5,3,2,Loyal,Kolkata
+C00884,349,5,32042.0,1,4,3,At Risk,Mumbai
+C00885,285,5,42981.0,2,4,4,At Risk,Pune
+C00886,307,5,31708.5,2,4,3,At Risk,Chennai
+C00887,11,13,162637.0,5,5,5,Champions,Mumbai
+C00888,141,3,8433.0,3,3,2,Loyal,Jaipur
+C00889,85,4,112228.0,4,4,5,Champions,Delhi
+C00890,65,10,150227.0,4,5,5,Champions,Kolkata
+C00891,51,2,102388.5,4,3,5,Loyal,Delhi
+C00892,202,7,157217.0,3,5,5,Loyal,Delhi
+C00893,225,5,23272.0,2,4,3,At Risk,Kolkata
+C00894,174,4,22718.0,3,4,3,Loyal,Hyderabad
+C00895,386,1,5100.0,1,1,1,Lost,Kolkata
+C00896,458,1,6588.0,1,1,1,Lost,Chennai
+C00897,343,2,9441.0,1,3,2,At Risk,Chennai
+C00898,27,5,18436.0,5,4,2,Champions,Bengaluru
+C00899,313,3,61955.0,2,3,4,At Risk,Mumbai
+C00900,235,3,17995.0,2,3,2,At Risk,Bengaluru
+C00901,9,8,98163.5,5,5,5,Champions,Bengaluru
+C00902,106,2,28823.0,4,3,3,Loyal,Jaipur
+C00903,108,4,91431.0,4,4,5,Champions,Mumbai
+C00904,151,2,11697.0,3,3,2,Loyal,Mumbai
+C00905,235,5,96296.0,2,4,5,At Risk,Chennai
+C00906,216,2,9145.5,2,3,2,At Risk,Kolkata
+C00907,354,1,18212.5,1,1,2,Lost,Chennai
+C00908,166,1,13802.0,3,1,2,Need Attention,Kolkata
+C00909,149,2,26033.5,3,3,3,Loyal,Delhi
+C00910,145,1,9196.0,3,1,2,Need Attention,Mumbai
+C00911,429,3,19117.0,1,3,2,At Risk,Mumbai
+C00912,211,5,11772.5,3,4,2,Loyal,Bengaluru
+C00913,30,2,60111.0,5,3,4,Loyal,Bengaluru
+C00914,289,10,145870.5,2,5,5,At Risk,Chennai
+C00915,92,4,21137.5,4,4,3,Champions,Kolkata
+C00916,395,1,8786.5,1,1,2,Lost,Jaipur
+C00917,349,5,30029.0,1,4,3,At Risk,Mumbai
+C00918,470,1,840.0,1,1,1,Lost,Delhi
+C00919,234,2,29873.0,2,3,3,At Risk,Delhi
+C00920,21,5,82501.0,5,4,5,Champions,Jaipur
+C00921,32,1,25729.0,5,1,3,New or Promising,Bengaluru
+C00922,2,3,52072.0,5,3,4,Loyal,Delhi
+C00923,122,1,1008.0,3,1,1,Need Attention,Hyderabad
+C00924,239,10,179386.0,2,5,5,At Risk,Bengaluru
+C00925,270,4,46843.0,2,4,4,At Risk,Bengaluru
+C00926,177,8,68285.5,3,5,4,Loyal,Delhi
+C00927,232,2,52561.0,2,3,4,At Risk,Chennai
+C00928,251,1,2530.0,2,1,1,Need Attention,Jaipur
+C00929,313,1,7739.5,2,1,2,Need Attention,Pune
+C00930,153,3,16668.0,3,3,2,Loyal,Jaipur
+C00931,375,5,74252.0,1,4,4,At Risk,Pune
+C00932,166,5,104785.5,3,4,5,Loyal,Hyderabad
+C00933,227,2,14594.0,2,3,2,At Risk,Bengaluru
+C00934,17,5,110829.0,5,4,5,Champions,Pune
+C00935,308,1,25962.0,2,1,3,Need Attention,Jaipur
+C00936,109,1,14372.0,4,1,2,New or Promising,Delhi
+C00937,345,2,6441.0,1,3,1,At Risk,Jaipur
+C00938,232,6,58197.5,2,5,4,At Risk,Chennai
+C00939,231,1,15400.0,2,1,2,Need Attention,Pune
+C00940,15,2,9680.0,5,3,2,Loyal,Bengaluru
+C00941,147,2,11162.0,3,3,2,Loyal,Kolkata
+C00942,11,10,101047.5,5,5,5,Champions,Chennai
+C00943,234,3,16277.5,2,3,2,At Risk,Bengaluru
+C00944,347,1,1740.0,1,1,1,Lost,Bengaluru
+C00945,132,4,107504.0,3,4,5,Loyal,Pune
+C00946,171,1,1920.0,3,1,1,Need Attention,Pune
+C00947,149,1,1160.0,3,1,1,Need Attention,Chennai
+C00948,436,11,137125.0,1,5,5,At Risk,Hyderabad
+C00949,395,9,64064.0,1,5,4,At Risk,Delhi
+C00950,18,4,94185.0,5,4,5,Champions,Hyderabad
+C00951,351,1,1734.0,1,1,1,Lost,Kolkata
+C00952,410,3,53952.0,1,3,4,At Risk,Hyderabad
+C00953,232,1,44442.5,2,1,4,Need Attention,Pune
+C00954,110,6,114309.0,4,5,5,Champions,Bengaluru
+C00955,7,4,43073.0,5,4,4,Champions,Pune
+C00956,208,2,46214.0,3,3,4,Loyal,Chennai
+C00957,100,1,27450.0,4,1,3,New or Promising,Chennai
+C00958,409,3,21729.0,1,3,3,At Risk,Pune
+C00959,53,6,22027.0,4,5,3,Champions,Jaipur
+C00960,24,1,5970.0,5,1,1,New or Promising,Pune
+C00961,140,1,21133.5,3,1,3,Need Attention,Hyderabad
+C00962,14,5,59005.0,5,4,4,Champions,Mumbai
+C00963,364,9,112156.0,1,5,5,At Risk,Chennai
+C00964,322,3,106196.5,2,3,5,At Risk,Pune
+C00965,15,4,53303.0,5,4,4,Champions,Bengaluru
+C00966,100,4,58421.5,4,4,4,Champions,Mumbai
+C00967,345,2,53027.0,1,3,4,At Risk,Hyderabad
+C00968,242,1,69236.0,2,1,4,Need Attention,Pune
+C00969,21,7,197038.0,5,5,5,Champions,Chennai
+C00970,104,2,41800.0,4,3,4,Loyal,Pune
+C00971,155,9,156064.5,3,5,5,Loyal,Chennai
+C00972,279,11,218570.5,2,5,5,At Risk,Pune
+C00973,111,6,173684.0,4,5,5,Champions,Chennai
+C00974,54,2,14256.5,4,3,2,Loyal,Kolkata
+C00975,114,1,2793.0,4,1,1,New or Promising,Kolkata
+C00976,254,2,22380.5,2,3,3,At Risk,Hyderabad
+C00977,42,4,54579.5,5,4,4,Champions,Jaipur
+C00978,136,5,68752.0,3,4,4,Loyal,Jaipur
+C00979,64,2,12278.0,4,3,2,Loyal,Chennai
+C00980,15,5,77870.0,5,4,5,Champions,Jaipur
+C00981,36,7,58309.5,5,5,4,Champions,Chennai
+C00982,254,2,35865.5,2,3,3,At Risk,Chennai
+C00983,85,4,27962.5,4,4,3,Champions,Chennai
+C00984,231,7,48418.0,2,5,4,At Risk,Bengaluru
+C00985,93,2,30561.5,4,3,3,Loyal,Delhi
+C00986,72,2,21827.0,4,3,3,Loyal,Jaipur
+C00987,227,1,6162.0,2,1,1,Need Attention,Jaipur
+C00988,470,1,47160.0,1,1,4,Lost,Chennai
+C00989,100,2,16278.0,4,3,2,Loyal,Kolkata
+C00990,58,9,168989.5,4,5,5,Champions,Mumbai
+C00991,19,1,17666.0,5,1,2,New or Promising,Pune
+C00992,346,2,6858.0,1,3,1,At Risk,Hyderabad
+C00993,75,3,74136.0,4,3,4,Loyal,Jaipur
+C00994,23,1,6840.0,5,1,1,New or Promising,Delhi
+C00995,161,1,27136.0,3,1,3,Need Attention,Bengaluru
+C00996,119,7,125316.5,3,5,5,Loyal,Hyderabad
+C00997,135,1,8400.0,3,1,2,Need Attention,Bengaluru
+C00998,54,3,12722.0,4,3,2,Loyal,Bengaluru
+C00999,3,2,47529.0,5,3,4,Loyal,Kolkata
+C01000,149,2,24999.0,3,3,3,Loyal,Mumbai
+C01001,20,3,7962.5,5,3,2,Loyal,Bengaluru
+C01002,205,2,7060.5,3,3,1,Loyal,Kolkata
+C01003,498,2,53952.0,1,3,4,At Risk,Delhi
+C01004,201,1,34038.0,3,1,3,Need Attention,Bengaluru
+C01005,158,2,11822.0,3,3,2,Loyal,Mumbai
+C01006,235,3,41402.5,2,3,4,At Risk,Jaipur
+C01007,113,3,37558.0,4,3,3,Loyal,Mumbai
+C01008,288,2,24582.0,2,3,3,At Risk,Pune
+C01009,473,3,7630.0,1,3,2,At Risk,Kolkata
+C01010,268,2,7130.0,2,3,1,At Risk,Hyderabad
+C01011,279,2,57842.0,2,3,4,At Risk,Jaipur
+C01012,412,1,35376.0,1,1,3,Lost,Bengaluru
+C01013,39,4,81766.5,5,4,5,Champions,Delhi
+C01014,116,3,76614.5,3,3,5,Loyal,Mumbai
+C01015,234,6,38596.0,2,5,3,At Risk,Jaipur
+C01016,224,3,13748.5,2,3,2,At Risk,Bengaluru
+C01017,181,12,141496.5,3,5,5,Loyal,Bengaluru
+C01018,245,1,23943.0,2,1,3,Need Attention,Chennai
+C01019,23,3,16724.0,5,3,2,Loyal,Jaipur
+C01020,484,2,7512.5,1,3,2,At Risk,Delhi
+C01021,529,1,3530.0,1,1,1,Lost,Chennai
+C01022,55,1,8985.0,4,1,2,New or Promising,Chennai
+C01023,385,1,13026.5,1,1,2,Lost,Pune
+C01024,393,1,3968.0,1,1,1,Lost,Mumbai
+C01025,450,3,49122.0,1,3,4,At Risk,Hyderabad
+C01026,199,3,26534.5,3,3,3,Loyal,Mumbai
+C01027,78,6,43084.5,4,5,4,Champions,Bengaluru
+C01028,86,1,25549.5,4,1,3,New or Promising,Mumbai
+C01029,243,4,72748.0,2,4,4,At Risk,Delhi
+C01030,237,1,6930.0,2,1,1,Need Attention,Bengaluru
+C01031,73,4,37981.5,4,4,3,Champions,Delhi
+C01032,262,3,73555.0,2,3,4,At Risk,Chennai
+C01033,17,5,48531.5,5,4,4,Champions,Bengaluru
+C01034,369,4,53365.0,1,4,4,At Risk,Bengaluru
+C01035,194,1,1050.0,3,1,1,Need Attention,Hyderabad
+C01036,17,3,86240.5,5,3,5,Loyal,Pune
+C01037,67,1,10334.0,4,1,2,New or Promising,Pune
+C01038,4,1,25129.5,5,1,3,New or Promising,Hyderabad
+C01039,44,8,133096.5,5,5,5,Champions,Mumbai
+C01040,192,2,13710.0,3,3,2,Loyal,Bengaluru
+C01041,54,4,32376.5,4,4,3,Champions,Hyderabad
+C01042,77,6,86671.5,4,5,5,Champions,Jaipur
+C01043,69,1,13609.0,4,1,2,New or Promising,Jaipur
+C01044,212,2,7400.0,3,3,2,Loyal,Jaipur
+C01045,269,5,45946.5,2,4,4,At Risk,Bengaluru
+C01046,31,7,101224.5,5,5,5,Champions,Mumbai
+C01047,135,1,460.0,3,1,1,Need Attention,Bengaluru
+C01048,23,5,76158.5,5,4,5,Champions,Hyderabad
+C01049,15,3,27278.0,5,3,3,Loyal,Mumbai
+C01050,358,9,136375.5,1,5,5,At Risk,Chennai
+C01051,52,4,36621.5,4,4,3,Champions,Jaipur
+C01052,392,1,5194.0,1,1,1,Lost,Bengaluru
+C01053,155,3,98687.0,3,3,5,Loyal,Mumbai
+C01054,249,5,52677.0,2,4,4,At Risk,Bengaluru
+C01055,245,1,21482.0,2,1,3,Need Attention,Mumbai
+C01056,181,3,45910.5,3,3,4,Loyal,Jaipur
+C01057,368,2,1536.0,1,3,1,At Risk,Delhi
+C01058,255,2,17823.0,2,3,2,At Risk,Chennai
+C01059,67,1,2185.0,4,1,1,New or Promising,Kolkata
+C01060,130,4,50333.5,3,4,4,Loyal,Jaipur
+C01061,99,3,37985.5,4,3,3,Loyal,Pune
+C01062,304,1,2440.0,2,1,1,Need Attention,Bengaluru
+C01063,292,6,64431.0,2,5,4,At Risk,Jaipur
+C01064,356,1,540.0,1,1,1,Lost,Pune
+C01065,7,9,77819.0,5,5,5,Champions,Chennai
+C01066,38,3,46468.0,5,3,4,Loyal,Chennai
+C01067,82,4,25104.5,4,4,3,Champions,Delhi
+C01068,182,2,35378.0,3,3,3,Loyal,Kolkata
+C01069,258,4,22196.5,2,4,3,At Risk,Mumbai
+C01070,17,1,3718.0,5,1,1,New or Promising,Mumbai
+C01071,175,2,13986.0,3,3,2,Loyal,Chennai
+C01072,250,4,10963.0,2,4,2,At Risk,Delhi
+C01073,164,2,12010.0,3,3,2,Loyal,Kolkata
+C01074,67,4,45000.5,4,4,4,Champions,Kolkata
+C01075,141,6,87396.0,3,5,5,Loyal,Mumbai
+C01076,73,1,1820.0,4,1,1,New or Promising,Jaipur
+C01077,494,1,2584.0,1,1,1,Lost,Chennai
+C01078,39,2,2608.0,5,3,1,Loyal,Delhi
+C01079,88,2,61778.0,4,3,4,Loyal,Pune
+C01080,189,2,30620.0,3,3,3,Loyal,Jaipur
+C01081,122,2,37814.0,3,3,3,Loyal,Hyderabad
+C01082,111,5,31510.0,4,4,3,Champions,Hyderabad
+C01083,133,2,42144.0,3,3,4,Loyal,Mumbai
+C01084,326,2,7963.0,1,3,2,At Risk,Delhi
+C01085,1,10,171889.0,5,5,5,Champions,Delhi
+C01086,6,5,104077.0,5,4,5,Champions,Bengaluru
+C01087,489,5,44551.0,1,4,4,At Risk,Pune
+C01088,83,3,23490.0,4,3,3,Loyal,Mumbai
+C01089,200,1,12320.0,3,1,2,Need Attention,Delhi
+C01090,89,4,23505.0,4,4,3,Champions,Chennai
+C01091,105,2,17090.5,4,3,2,Loyal,Kolkata
+C01092,111,4,66189.5,4,4,4,Champions,Jaipur
+C01093,334,2,6168.0,1,3,1,At Risk,Pune
+C01094,78,1,6344.0,4,1,1,New or Promising,Hyderabad
+C01095,1,12,129929.5,5,5,5,Champions,Chennai
+C01096,85,3,30657.0,4,3,3,Loyal,Pune
+C01097,155,1,19670.0,3,1,2,Need Attention,Hyderabad
+C01098,45,4,24114.5,5,4,3,Champions,Bengaluru
+C01099,483,1,3980.0,1,1,1,Lost,Jaipur
+C01100,243,3,17903.5,2,3,2,At Risk,Mumbai
+C01101,345,4,163150.0,1,4,5,At Risk,Pune
+C01102,91,6,81741.5,4,5,5,Champions,Jaipur
+C01103,72,1,16005.5,4,1,2,New or Promising,Pune
+C01104,375,6,41985.5,1,5,4,At Risk,Jaipur
+C01105,19,2,31676.0,5,3,3,Loyal,Chennai
+C01106,489,5,120912.0,1,4,5,At Risk,Delhi
+C01107,66,1,1300.0,4,1,1,New or Promising,Mumbai
+C01108,44,13,101323.5,5,5,5,Champions,Bengaluru
+C01109,42,3,10327.5,5,3,2,Loyal,Hyderabad
+C01110,22,6,112658.0,5,5,5,Champions,Chennai
+C01111,27,2,22000.0,5,3,3,Loyal,Delhi
+C01112,276,2,48682.0,2,3,4,At Risk,Pune
+C01113,12,7,56147.0,5,5,4,Champions,Pune
+C01114,186,2,8540.0,3,3,2,Loyal,Bengaluru
+C01115,475,1,10567.0,1,1,2,Lost,Kolkata
+C01116,117,3,83899.0,3,3,5,Loyal,Delhi
+C01117,266,1,10117.5,2,1,2,Need Attention,Delhi
+C01118,248,4,16400.5,2,4,2,At Risk,Bengaluru
+C01119,252,1,6816.0,2,1,1,Need Attention,Delhi
+C01120,260,1,13999.0,2,1,2,Need Attention,Chennai
+C01121,362,1,3310.0,1,1,1,Lost,Delhi
+C01122,408,3,69813.5,1,3,4,At Risk,Kolkata
+C01123,67,1,30593.5,4,1,3,New or Promising,Mumbai
+C01124,508,1,8122.0,1,1,2,Lost,Delhi
+C01125,24,12,255068.5,5,5,5,Champions,Jaipur
+C01126,75,2,39481.0,4,3,3,Loyal,Pune
+C01127,4,1,11224.0,5,1,2,New or Promising,Hyderabad
+C01128,47,1,4696.0,5,1,1,New or Promising,Chennai
+C01129,123,1,2683.5,3,1,1,Need Attention,Mumbai
+C01130,292,2,25525.0,2,3,3,At Risk,Bengaluru
+C01131,298,1,3740.0,2,1,1,Need Attention,Kolkata
+C01132,84,6,45858.5,4,5,4,Champions,Hyderabad
+C01133,41,2,56493.0,5,3,4,Loyal,Bengaluru
+C01134,160,2,14449.0,3,3,2,Loyal,Delhi
+C01135,409,11,89762.0,1,5,5,At Risk,Hyderabad
+C01136,25,4,48895.0,5,4,4,Champions,Hyderabad
+C01137,248,2,15257.0,2,3,2,At Risk,Bengaluru
+C01138,273,2,18736.0,2,3,2,At Risk,Kolkata
+C01139,355,1,8180.0,1,1,2,Lost,Pune
+C01140,51,1,33187.0,4,1,3,New or Promising,Bengaluru
+C01141,17,12,174342.0,5,5,5,Champions,Chennai
+C01142,262,4,77186.0,2,4,5,At Risk,Chennai
+C01143,304,1,13891.5,2,1,2,Need Attention,Delhi
+C01144,178,5,61625.0,3,4,4,Loyal,Pune
+C01145,197,4,69625.0,3,4,4,Loyal,Kolkata
+C01146,12,4,55145.5,5,4,4,Champions,Delhi
+C01147,449,2,1988.0,1,3,1,At Risk,Mumbai
+C01148,504,3,77594.0,1,3,5,At Risk,Hyderabad
+C01150,17,1,14540.0,5,1,2,New or Promising,Bengaluru
+C01151,289,1,389.5,2,1,1,Need Attention,Pune
+C01152,40,4,76629.0,5,4,5,Champions,Mumbai
+C01153,9,3,63848.0,5,3,4,Loyal,Jaipur
+C01154,282,4,116894.0,2,4,5,At Risk,Chennai
+C01155,295,5,137448.5,2,5,5,At Risk,Pune
+C01156,5,4,54993.5,5,4,4,Champions,Delhi
+C01157,129,6,65925.5,3,5,4,Loyal,Pune
+C01158,282,1,2835.0,2,1,1,Need Attention,Chennai
+C01159,468,1,2210.0,1,1,1,Lost,Kolkata
+C01160,500,1,71069.5,1,1,4,Lost,Pune
+C01161,258,1,63971.0,2,1,4,Need Attention,Delhi
+C01162,42,2,112669.0,5,3,5,Loyal,Mumbai
+C01163,355,2,6287.5,1,3,1,At Risk,Mumbai
+C01164,332,1,520.0,1,1,1,Lost,Delhi
+C01165,323,3,34139.0,1,3,3,At Risk,Mumbai
+C01166,304,3,106461.0,2,3,5,At Risk,Kolkata
+C01167,275,4,81565.5,2,4,5,At Risk,Hyderabad
+C01168,69,3,68407.0,4,3,4,Loyal,Kolkata
+C01169,12,1,22911.0,5,1,3,New or Promising,Kolkata
+C01170,103,2,23473.5,4,3,3,Loyal,Bengaluru
+C01171,82,1,24038.0,4,1,3,New or Promising,Bengaluru
+C01172,483,4,112049.0,1,4,5,At Risk,Kolkata
+C01173,95,3,31691.5,4,3,3,Loyal,Hyderabad
+C01174,137,2,31157.5,3,3,3,Loyal,Mumbai
+C01175,462,1,1850.0,1,1,1,Lost,Mumbai
+C01176,249,3,27682.0,2,3,3,At Risk,Mumbai
+C01177,144,1,2004.0,3,1,1,Need Attention,Jaipur
+C01178,234,2,16233.5,2,3,2,At Risk,Pune
+C01179,299,7,148120.5,2,5,5,At Risk,Delhi
+C01180,54,3,75610.0,4,3,4,Loyal,Mumbai
+C01181,250,1,21367.0,2,1,3,Need Attention,Bengaluru
+C01182,94,1,3780.0,4,1,1,New or Promising,Bengaluru
+C01183,230,3,109841.0,2,3,5,At Risk,Pune
+C01184,153,2,34082.0,3,3,3,Loyal,Pune
+C01185,442,13,118540.0,1,5,5,At Risk,Pune
+C01186,328,5,105076.0,1,5,5,At Risk,Bengaluru
+C01187,487,1,38340.0,1,1,3,Lost,Kolkata
+C01188,350,1,2261.0,1,1,1,Lost,Delhi
+C01189,155,4,32640.0,3,4,3,Loyal,Bengaluru
+C01190,1,1,8217.0,5,1,2,New or Promising,Jaipur
+C01191,315,4,26140.0,2,4,3,At Risk,Bengaluru
+C01192,400,2,50958.5,1,3,4,At Risk,Bengaluru
+C01193,7,5,95919.0,5,5,5,Champions,Bengaluru
+C01194,293,2,50781.0,2,3,4,At Risk,Bengaluru
+C01195,53,4,34781.0,4,4,3,Champions,Pune
+C01196,25,3,30397.0,5,3,3,Loyal,Chennai
+C01197,289,1,6180.0,2,1,1,Need Attention,Chennai
+C01198,21,1,6408.0,5,1,1,New or Promising,Kolkata
+C01199,195,4,26326.0,3,4,3,Loyal,Pune
+C01200,21,9,97883.0,5,5,5,Champions,Hyderabad
+C01201,57,4,47747.5,4,4,4,Champions,Hyderabad
+C01202,164,6,36398.5,3,5,3,Loyal,Chennai
+C01203,89,4,160749.5,4,4,5,Champions,Kolkata
+C01204,280,1,4656.0,2,1,1,Need Attention,Kolkata
+C01205,165,1,11562.0,3,1,2,Need Attention,Pune
+C01206,328,1,19230.0,1,1,2,Lost,Jaipur
+C01207,251,2,37578.0,2,3,3,At Risk,Chennai
+C01208,7,2,13733.0,5,3,2,Loyal,Chennai
+C01209,218,1,11764.5,2,1,2,Need Attention,Hyderabad
+C01210,93,2,3370.0,4,3,1,Loyal,Kolkata
+C01211,111,2,15980.0,4,3,2,Loyal,Mumbai
+C01212,382,1,1094.0,1,1,1,Lost,Mumbai
+C01213,23,4,52212.0,5,4,4,Champions,Hyderabad
+C01214,283,1,4784.0,2,1,1,Need Attention,Mumbai
+C01215,183,1,19058.0,3,1,2,Need Attention,Delhi
+C01216,107,1,5980.0,4,1,1,New or Promising,Delhi
+C01217,266,9,176302.5,2,5,5,At Risk,Mumbai
+C01218,113,4,18484.5,4,4,2,Champions,Bengaluru
+C01219,268,6,45168.5,2,5,4,At Risk,Kolkata
+C01220,200,4,100394.5,3,4,5,Loyal,Mumbai
+C01221,120,1,29891.0,3,1,3,Need Attention,Delhi
+C01222,27,4,40689.5,5,4,4,Champions,Kolkata
+C01223,145,1,2079.0,3,1,1,Need Attention,Delhi
+C01224,253,1,4516.0,2,1,1,Need Attention,Jaipur
+C01225,7,3,80141.5,5,3,5,Loyal,Delhi
+C01226,436,1,1390.0,1,1,1,Lost,Delhi
+C01227,163,1,3357.0,3,1,1,Need Attention,Mumbai
+C01228,53,7,125669.0,4,5,5,Champions,Pune
+C01229,369,2,88992.0,1,3,5,At Risk,Jaipur
+C01230,164,1,40146.0,3,1,4,Need Attention,Jaipur
+C01231,347,2,9458.0,1,3,2,At Risk,Mumbai
+C01232,85,2,21846.0,4,3,3,Loyal,Jaipur
+C01233,169,2,19656.0,3,3,2,Loyal,Jaipur
+C01234,148,4,46024.0,3,4,4,Loyal,Mumbai
+C01235,27,5,126572.0,5,5,5,Champions,Hyderabad
+C01236,264,5,29010.0,2,5,3,At Risk,Chennai
+C01237,67,5,84896.0,4,5,5,Champions,Bengaluru
+C01238,439,1,50915.5,1,1,4,Lost,Pune
+C01239,303,12,157773.5,2,5,5,At Risk,Mumbai
+C01240,128,5,281153.0,3,5,5,Loyal,Delhi
+C01241,173,1,2880.0,3,1,1,Need Attention,Kolkata
+C01242,18,2,10708.5,5,3,2,Loyal,Delhi
+C01243,48,4,19868.0,4,4,3,Champions,Pune
+C01244,142,1,2030.0,3,1,1,Need Attention,Pune
+C01245,95,1,1030.0,4,1,1,New or Promising,Bengaluru
+C01246,156,3,64210.0,3,3,4,Loyal,Chennai
+C01247,169,1,27710.0,3,1,3,Need Attention,Pune
+C01248,279,3,33778.0,2,3,3,At Risk,Pune
+C01249,30,1,57196.0,5,1,4,New or Promising,Jaipur
+C01250,171,3,34687.5,3,3,3,Loyal,Delhi
+C01251,257,2,24474.0,2,3,3,At Risk,Kolkata
+C01252,59,1,4522.0,4,1,1,New or Promising,Mumbai
+C01253,325,1,68701.0,1,1,4,Lost,Kolkata
+C01254,278,7,45077.5,2,5,4,At Risk,Kolkata
+C01255,180,1,1000.0,3,1,1,Need Attention,Kolkata
+C01256,1,10,148912.5,5,5,5,Champions,Hyderabad
+C01257,95,1,350.0,4,1,1,New or Promising,Kolkata
+C01258,63,6,205633.5,4,5,5,Champions,Hyderabad
+C01259,9,6,86580.0,5,5,5,Champions,Kolkata
+C01260,87,5,58325.5,4,5,4,Champions,Kolkata
+C01261,453,3,26504.0,1,3,3,At Risk,Jaipur
+C01262,218,1,2320.0,2,1,1,Need Attention,Delhi
+C01263,155,2,42079.5,3,3,4,Loyal,Jaipur
+C01264,331,2,23010.5,1,3,3,At Risk,Delhi
+C01265,337,4,68234.5,1,4,4,At Risk,Kolkata
+C01266,40,1,5018.0,5,1,1,New or Promising,Chennai
+C01267,269,1,6029.0,2,1,1,Need Attention,Kolkata
+C01268,231,1,6234.0,2,1,1,Need Attention,Pune
+C01269,389,5,19978.0,1,5,3,At Risk,Hyderabad
+C01270,153,6,54170.5,3,5,4,Loyal,Bengaluru
+C01271,196,1,2655.0,3,1,1,Need Attention,Pune
+C01272,108,2,17663.0,4,3,2,Loyal,Chennai
+C01273,310,1,2166.0,2,1,1,Need Attention,Hyderabad
+C01274,27,4,66404.0,5,4,4,Champions,Kolkata
+C01275,36,1,7540.0,5,1,2,New or Promising,Mumbai
+C01276,64,8,56919.5,4,5,4,Champions,Kolkata
+C01277,301,1,6234.0,2,1,1,Need Attention,Bengaluru
+C01278,205,1,5466.0,3,1,1,Need Attention,Bengaluru
+C01279,257,5,29731.5,2,5,3,At Risk,Hyderabad
+C01280,234,1,64178.0,2,1,4,Need Attention,Pune
+C01281,203,6,49249.5,3,5,4,Loyal,Jaipur
+C01282,391,1,23720.5,1,1,3,Lost,Mumbai
+C01283,32,3,9372.0,5,3,2,Loyal,Mumbai
+C01284,241,3,22109.5,2,3,3,At Risk,Hyderabad
+C01285,55,3,26356.0,4,3,3,Loyal,Pune
+C01286,53,1,27969.0,4,1,3,New or Promising,Pune
+C01287,226,2,19397.0,2,3,2,At Risk,Pune
+C01288,132,5,62130.0,3,5,4,Loyal,Bengaluru
+C01289,10,4,47878.0,5,4,4,Champions,Delhi
+C01290,84,1,997.5,4,1,1,New or Promising,Chennai
+C01291,103,3,43647.0,4,3,4,Loyal,Hyderabad
+C01292,452,4,131015.0,1,4,5,At Risk,Bengaluru
+C01293,423,3,48961.0,1,3,4,At Risk,Jaipur
+C01294,149,3,9980.0,3,3,2,Loyal,Chennai
+C01295,90,1,10384.0,4,1,2,New or Promising,Jaipur
+C01296,90,3,22430.5,4,4,3,Champions,Hyderabad
+C01297,206,1,34898.0,3,1,3,Need Attention,Chennai
+C01298,57,2,7024.0,4,3,1,Loyal,Hyderabad
+C01299,124,1,8305.0,3,1,2,Need Attention,Pune
+C01300,303,4,140808.0,2,4,5,At Risk,Mumbai
+C01301,166,2,63798.0,3,3,4,Loyal,Chennai
+C01302,5,1,1989.0,5,1,1,New or Promising,Hyderabad
+C01303,46,1,1210.0,5,1,1,New or Promising,Hyderabad
+C01304,466,1,2568.0,1,1,1,Lost,Kolkata
+C01305,343,5,60940.0,1,5,4,At Risk,Hyderabad
+C01306,484,4,11434.5,1,4,2,At Risk,Mumbai
+C01307,2,1,2812.0,5,1,1,New or Promising,Bengaluru
+C01308,451,1,128456.0,1,1,5,Lost,Kolkata
+C01309,292,6,113085.5,2,5,5,At Risk,Jaipur
+C01310,121,2,43256.0,3,3,4,Loyal,Kolkata
+C01311,38,5,29546.0,5,5,3,Champions,Kolkata
+C01312,407,2,2980.0,1,3,1,At Risk,Jaipur
+C01313,29,5,60815.0,5,5,4,Champions,Mumbai
+C01314,23,2,50732.0,5,3,4,Loyal,Chennai
+C01315,65,2,66518.0,4,3,4,Loyal,Jaipur
+C01316,364,6,54035.0,1,5,4,At Risk,Chennai
+C01317,124,1,9053.0,3,1,2,Need Attention,Bengaluru
+C01318,67,4,51136.0,4,4,4,Champions,Hyderabad
+C01319,174,2,7974.0,3,3,2,Loyal,Kolkata
+C01320,16,3,26479.5,5,4,3,Champions,Chennai
+C01321,99,1,27999.0,4,1,3,New or Promising,Hyderabad
+C01322,26,3,50415.0,5,4,4,Champions,Kolkata
+C01323,344,2,14630.0,1,3,2,At Risk,Hyderabad
+C01324,236,2,5261.5,2,3,1,At Risk,Chennai
+C01325,116,3,32463.0,3,4,3,Loyal,Pune
+C01326,273,7,54081.0,2,5,4,At Risk,Chennai
+C01327,153,1,4150.0,3,1,1,Need Attention,Hyderabad
+C01328,201,2,8262.0,3,3,2,Loyal,Kolkata
+C01329,267,4,50030.5,2,4,4,At Risk,Pune
+C01330,44,6,79958.5,5,5,5,Champions,Bengaluru
+C01331,458,3,67229.5,1,4,4,At Risk,Jaipur
+C01332,127,1,20035.0,3,1,3,Need Attention,Delhi
+C01333,22,2,14115.0,5,3,2,Loyal,Kolkata
+C01334,1,3,17720.0,5,4,2,Champions,Jaipur
+C01335,21,2,9540.0,5,3,2,Loyal,Hyderabad
+C01336,367,3,34218.0,1,4,3,At Risk,Hyderabad
+C01337,365,2,14226.0,1,3,2,At Risk,Kolkata
+C01338,231,2,25885.0,2,3,3,At Risk,Hyderabad
+C01339,89,1,2106.0,4,1,1,New or Promising,Bengaluru
+C01340,356,1,40144.0,1,1,3,Lost,Hyderabad
+C01341,193,1,8588.5,3,1,2,Need Attention,Kolkata
+C01342,40,1,410.0,5,1,1,New or Promising,Pune
+C01343,186,1,1210.0,3,1,1,Need Attention,Bengaluru
+C01344,89,5,128266.5,4,5,5,Champions,Mumbai
+C01345,5,12,394156.5,5,5,5,Champions,Delhi
+C01346,429,8,83947.0,1,5,5,At Risk,Bengaluru
+C01347,287,1,12345.0,2,1,2,Need Attention,Chennai
+C01348,480,3,10922.0,1,4,2,At Risk,Mumbai
+C01349,68,3,106935.0,4,4,5,Champions,Mumbai
+C01350,29,3,13700.5,5,4,2,Champions,Pune
+C01351,55,2,40432.5,4,3,4,Loyal,Chennai
+C01352,352,1,52869.0,1,1,4,Lost,Hyderabad
+C01353,93,1,1260.0,4,1,1,New or Promising,Delhi
+C01354,12,3,14262.5,5,4,2,Champions,Jaipur
+C01355,24,4,89930.0,5,4,5,Champions,Kolkata
+C01356,156,1,1360.0,3,1,1,Need Attention,Jaipur
+C01357,315,2,12275.0,2,3,2,At Risk,Kolkata
+C01358,298,3,11164.0,2,4,2,At Risk,Jaipur
+C01359,118,9,36952.5,3,5,3,Loyal,Mumbai
+C01360,364,6,36740.0,1,5,3,At Risk,Mumbai
+C01361,66,7,60030.0,4,5,4,Champions,Kolkata
+C01362,50,5,116813.0,4,5,5,Champions,Mumbai
+C01363,225,5,18702.0,2,5,2,At Risk,Jaipur
+C01364,443,4,80953.5,1,4,5,At Risk,Kolkata
+C01365,148,1,2076.0,3,1,1,Need Attention,Pune
+C01366,427,2,36770.0,1,3,3,At Risk,Pune
+C01367,19,5,71329.0,5,5,4,Champions,Kolkata
+C01368,7,6,199361.5,5,5,5,Champions,Bengaluru
+C01369,111,1,900.0,4,1,1,New or Promising,Jaipur
+C01370,45,2,13248.0,5,3,2,Loyal,Hyderabad
+C01371,315,2,11819.0,2,3,2,At Risk,Hyderabad
+C01372,254,11,84444.5,2,5,5,At Risk,Delhi
+C01373,319,1,4180.0,2,1,1,Need Attention,Pune
+C01374,84,4,35112.0,4,4,3,Champions,Jaipur
+C01375,194,1,4770.0,3,1,1,Need Attention,Chennai
+C01376,18,2,34749.0,5,3,3,Loyal,Delhi
+C01377,304,2,49358.0,2,3,4,At Risk,Mumbai
+C01378,47,1,3098.5,5,1,1,New or Promising,Kolkata
+C01379,340,1,3450.0,1,1,1,Lost,Mumbai
+C01380,139,4,80598.0,3,4,5,Loyal,Hyderabad
+C01381,91,4,30952.0,4,4,3,Champions,Chennai
+C01382,101,1,5090.0,4,1,1,New or Promising,Pune
+C01383,58,5,100627.5,4,5,5,Champions,Jaipur
+C01384,21,4,43326.0,5,4,4,Champions,Delhi
+C01385,204,3,42843.0,3,4,4,Loyal,Mumbai
+C01386,38,4,57638.5,5,4,4,Champions,Chennai
+C01387,237,1,1600.0,2,1,1,Need Attention,Kolkata
+C01388,44,1,1224.0,5,1,1,New or Promising,Hyderabad
+C01389,90,1,1206.0,4,1,1,New or Promising,Hyderabad
+C01390,95,3,44498.0,4,4,4,Champions,Pune
+C01391,222,3,17220.0,2,4,2,At Risk,Mumbai
+C01392,427,2,21136.5,1,3,3,At Risk,Mumbai
+C01393,85,8,70009.5,4,5,4,Champions,Chennai
+C01394,25,4,46957.0,5,4,4,Champions,Jaipur
+C01395,416,1,6826.0,1,1,1,Lost,Mumbai
+C01396,301,1,6463.5,2,1,1,Need Attention,Jaipur
+C01397,61,2,46947.5,4,3,4,Loyal,Kolkata
+C01398,277,2,15201.0,2,3,2,At Risk,Mumbai
+C01399,133,2,1608.0,3,3,1,Loyal,Mumbai
+C01400,283,7,160198.5,2,5,5,At Risk,Delhi
+C01401,8,4,10322.0,5,4,2,Champions,Delhi
+C01402,271,4,9944.0,2,4,2,At Risk,Chennai
+C01403,9,3,27852.0,5,4,3,Champions,Delhi
+C01404,93,11,170332.5,4,5,5,Champions,Hyderabad
+C01405,34,6,53561.5,5,5,4,Champions,Chennai
+C01406,300,8,134270.5,2,5,5,At Risk,Pune
+C01407,299,3,16751.0,2,4,2,At Risk,Delhi
+C01408,4,7,35454.0,5,5,3,Champions,Jaipur
+C01409,345,3,21466.0,1,4,3,At Risk,Delhi
+C01410,50,4,38623.0,4,4,3,Champions,Pune
+C01411,38,3,69796.0,5,4,4,Champions,Delhi
+C01412,22,4,104628.5,5,4,5,Champions,Pune
+C01413,446,1,7899.5,1,1,2,Lost,Bengaluru
+C01414,221,4,49333.0,2,4,4,At Risk,Jaipur
+C01415,391,2,29457.0,1,3,3,At Risk,Bengaluru
+C01416,97,4,35244.5,4,4,3,Champions,Chennai
+C01417,271,1,3303.0,2,1,1,Need Attention,Kolkata
+C01418,49,2,45792.5,4,3,4,Loyal,Bengaluru
+C01419,172,1,10192.0,3,1,2,Need Attention,Bengaluru
+C01420,16,2,13610.0,5,3,2,Loyal,Mumbai
+C01421,120,2,8280.0,3,3,2,Loyal,Pune
+C01422,171,7,72252.0,3,5,4,Loyal,Bengaluru
+C01423,26,7,24084.5,5,5,3,Champions,Bengaluru
+C01424,178,9,191403.5,3,5,5,Loyal,Chennai
+C01425,299,3,14949.0,2,4,2,At Risk,Jaipur
+C01426,9,5,66859.5,5,5,4,Champions,Mumbai
+C01427,214,1,1900.0,2,1,1,Need Attention,Bengaluru
+C01428,380,3,20272.0,1,4,3,At Risk,Bengaluru
+C01429,317,2,6688.0,2,3,1,At Risk,Chennai
+C01430,9,1,2880.0,5,1,1,New or Promising,Pune
+C01431,18,1,14230.0,5,1,2,New or Promising,Mumbai
+C01432,188,1,12972.0,3,1,2,Need Attention,Kolkata
+C01433,233,4,30442.0,2,4,3,At Risk,Delhi
+C01434,141,6,131876.0,3,5,5,Loyal,Bengaluru
+C01435,101,11,336147.5,4,5,5,Champions,Mumbai
+C01436,4,4,43379.5,5,4,4,Champions,Jaipur
+C01437,22,6,55650.0,5,5,4,Champions,Delhi
+C01438,79,3,123024.5,4,4,5,Champions,Kolkata
+C01439,115,8,72684.0,3,5,4,Loyal,Hyderabad
+C01440,90,1,1320.0,4,1,1,New or Promising,Bengaluru
+C01441,80,1,6240.0,4,1,1,New or Promising,Jaipur
+C01442,438,4,83592.0,1,4,5,At Risk,Hyderabad
+C01443,122,1,306.0,3,1,1,Need Attention,Kolkata
+C01444,39,7,148990.0,5,5,5,Champions,Mumbai
+C01445,148,2,25604.5,3,3,3,Loyal,Mumbai
+C01446,173,4,94374.0,3,4,5,Loyal,Kolkata
+C01447,58,4,87703.0,4,4,5,Champions,Kolkata
+C01448,94,3,14085.5,4,4,2,Champions,Jaipur
+C01449,509,1,7137.5,1,1,2,Lost,Mumbai
+C01450,79,1,6686.0,4,1,1,New or Promising,Kolkata
+C01451,93,3,26739.0,4,4,3,Champions,Bengaluru
+C01452,119,1,24636.0,3,1,3,Need Attention,Delhi
+C01453,26,9,164670.0,5,5,5,Champions,Bengaluru
+C01454,168,1,11100.0,3,1,2,Need Attention,Jaipur
+C01455,22,2,4280.0,5,3,1,Loyal,Delhi
+C01456,10,2,4192.0,5,3,1,Loyal,Bengaluru
+C01457,503,1,45508.0,1,1,4,Lost,Chennai
+C01458,448,1,7270.0,1,1,2,Lost,Chennai
+C01459,248,1,4196.0,2,1,1,Need Attention,Delhi
+C01460,68,4,31344.0,4,4,3,Champions,Bengaluru
+C01461,305,2,44759.5,2,3,4,At Risk,Bengaluru
+C01462,278,2,21776.0,2,3,3,At Risk,Bengaluru
+C01463,85,3,90139.5,4,4,5,Champions,Delhi
+C01464,44,3,14412.0,5,4,2,Champions,Bengaluru
+C01465,29,2,43368.0,5,3,4,Loyal,Hyderabad
+C01466,49,5,40328.0,4,5,4,Champions,Delhi
+C01467,368,1,19315.5,1,1,2,Lost,Bengaluru
+C01468,81,1,3556.0,4,1,1,New or Promising,Chennai
+C01469,70,1,5755.5,4,1,1,New or Promising,Bengaluru
+C01470,242,1,2782.0,2,1,1,Need Attention,Hyderabad
+C01471,101,4,40061.0,4,4,3,Champions,Hyderabad
+C01472,152,3,31876.0,3,4,3,Loyal,Pune
+C01473,402,1,2192.5,1,1,1,Lost,Chennai
+C01474,101,1,8850.0,4,1,2,New or Promising,Hyderabad
+C01475,264,6,120080.5,2,5,5,At Risk,Pune
+C01476,255,1,6090.0,2,1,1,Need Attention,Jaipur
+C01477,381,1,5091.5,1,1,1,Lost,Delhi
+C01478,422,1,11995.5,1,1,2,Lost,Pune
+C01479,188,2,24395.0,3,3,3,Loyal,Jaipur
+C01480,233,2,17394.5,2,3,2,At Risk,Kolkata
+C01481,82,4,29343.5,4,4,3,Champions,Chennai
+C01482,297,4,25425.0,2,4,3,At Risk,Bengaluru
+C01483,210,1,46027.5,3,1,4,Need Attention,Kolkata
+C01484,409,1,1701.0,1,1,1,Lost,Jaipur
+C01485,118,3,90361.5,3,4,5,Loyal,Jaipur
+C01486,267,1,2920.0,2,1,1,Need Attention,Kolkata
+C01487,190,1,25593.0,3,1,3,Need Attention,Mumbai
+C01488,6,4,11120.0,5,4,2,Champions,Pune
+C01489,117,2,62974.0,3,3,4,Loyal,Bengaluru
+C01490,116,1,1011.0,3,1,1,Need Attention,Delhi
+C01491,165,2,11907.0,3,3,2,Loyal,Jaipur
+C01492,43,4,61011.0,5,4,4,Champions,Chennai
+C01493,24,19,201124.0,5,5,5,Champions,Mumbai
+C01494,283,4,97379.5,2,4,5,At Risk,Delhi
+C01495,322,1,5112.0,2,1,1,Need Attention,Hyderabad
+C01496,111,1,18143.0,4,1,2,New or Promising,Mumbai
+C01497,194,1,8072.0,3,1,2,Need Attention,Delhi
+C01498,203,1,10212.0,3,1,2,Need Attention,Pune
+C01499,183,9,85437.5,3,5,5,Loyal,Mumbai
+C01500,474,7,127372.0,1,5,5,At Risk,Hyderabad
+C01501,258,3,14872.0,2,4,2,At Risk,Pune
+C01502,320,4,52405.5,2,4,4,At Risk,Kolkata
+C01503,8,8,239107.0,5,5,5,Champions,Mumbai
+C01504,501,3,6439.5,1,4,1,At Risk,Kolkata
+C01505,5,7,114358.5,5,5,5,Champions,Jaipur
+C01506,327,2,45477.0,1,3,4,At Risk,Delhi
+C01507,329,1,53830.0,1,2,4,Lost,Hyderabad
+C01508,62,10,169303.0,4,5,5,Champions,Mumbai
+C01509,297,4,56509.0,2,4,4,At Risk,Bengaluru
+C01510,1,1,1160.0,5,2,1,New or Promising,Pune
+C01511,283,4,47435.0,2,4,4,At Risk,Bengaluru
+C01512,325,3,59592.0,1,4,4,At Risk,Hyderabad
+C01513,8,11,153186.5,5,5,5,Champions,Hyderabad
+C01514,197,4,72974.0,3,4,4,Loyal,Kolkata
+C01515,120,3,98039.0,3,4,5,Loyal,Jaipur
+C01516,5,19,221398.5,5,5,5,Champions,Kolkata
+C01517,1,4,101426.0,5,4,5,Champions,Mumbai
+C01518,21,1,448.0,5,2,1,New or Promising,Kolkata
+C01519,239,4,15814.0,2,4,2,At Risk,Mumbai
+C01520,123,2,15601.0,3,3,2,Loyal,Pune
+C01521,6,2,54300.0,5,3,4,Loyal,Delhi
+C01522,12,2,24980.0,5,3,3,Loyal,Mumbai
+C01523,138,1,21436.0,3,2,3,Need Attention,Bengaluru
+C01524,194,2,40096.0,3,3,3,Loyal,Hyderabad
+C01525,228,3,55144.5,2,4,4,At Risk,Delhi
+C01526,253,1,8531.0,2,2,2,Need Attention,Delhi
+C01527,320,2,32244.0,2,3,3,At Risk,Pune
+C01528,311,2,14070.0,2,3,2,At Risk,Pune
+C01529,46,7,84356.0,5,5,5,Champions,Bengaluru
+C01530,424,1,5239.0,1,2,1,Lost,Delhi
+C01531,136,1,1300.0,3,2,1,Need Attention,Bengaluru
+C01532,210,9,93374.5,3,5,5,Loyal,Bengaluru
+C01533,195,4,49485.0,3,4,4,Loyal,Mumbai
+C01534,42,4,32234.0,5,4,3,Champions,Delhi
+C01535,51,5,53985.0,4,5,4,Champions,Chennai
+C01536,6,5,58196.5,5,5,4,Champions,Delhi
+C01537,108,1,1026.0,4,2,1,New or Promising,Mumbai
+C01538,145,2,101637.5,3,3,5,Loyal,Kolkata
+C01539,240,2,41552.5,2,3,4,At Risk,Kolkata
+C01540,231,2,36698.0,2,3,3,At Risk,Bengaluru
+C01541,151,14,455868.5,3,5,5,Loyal,Kolkata
+C01542,129,3,38011.0,3,4,3,Loyal,Chennai
+C01543,88,1,11132.0,4,2,2,New or Promising,Kolkata
+C01544,68,9,136853.5,4,5,5,Champions,Bengaluru
+C01545,1,4,86360.5,5,4,5,Champions,Chennai
+C01546,97,4,22612.0,4,4,3,Champions,Chennai
+C01547,13,6,36969.0,5,5,3,Champions,Jaipur
+C01548,239,1,4408.0,2,2,1,Need Attention,Jaipur
+C01549,337,1,56028.0,1,2,4,Lost,Jaipur
+C01550,48,1,2817.0,4,2,1,New or Promising,Bengaluru
+C01551,49,3,22145.0,4,4,3,Champions,Bengaluru
+C01552,153,1,2079.0,3,2,1,Need Attention,Bengaluru
+C01553,133,8,163244.5,3,5,5,Loyal,Kolkata
+C01554,1,8,101978.5,5,5,5,Champions,Jaipur
+C01555,336,1,25874.0,1,2,3,Lost,Pune
+C01556,450,2,31838.0,1,3,3,At Risk,Hyderabad
+C01557,4,4,29066.0,5,4,3,Champions,Hyderabad
+C01558,411,3,12526.0,1,4,2,At Risk,Kolkata
+C01559,136,5,37586.5,3,5,3,Loyal,Pune
+C01560,341,1,5390.0,1,2,1,Lost,Kolkata
+C01561,401,1,15490.0,1,2,2,Lost,Kolkata
+C01562,67,2,29167.0,4,3,3,Loyal,Mumbai
+C01563,252,3,18597.5,2,4,2,At Risk,Chennai
+C01564,90,2,3493.0,4,3,1,Loyal,Mumbai
+C01565,189,2,12642.0,3,3,2,Loyal,Bengaluru
+C01566,430,4,147858.5,1,4,5,At Risk,Kolkata
+C01567,252,1,16080.0,2,2,2,Need Attention,Chennai
+C01568,482,1,7156.5,1,2,2,Lost,Pune
+C01569,17,5,110435.0,5,5,5,Champions,Bengaluru
+C01570,105,5,53933.0,4,5,4,Champions,Bengaluru
+C01571,426,1,8112.0,1,2,2,Lost,Bengaluru
+C01572,449,9,137406.0,1,5,5,At Risk,Mumbai
+C01573,24,2,5972.0,5,3,1,Loyal,Mumbai
+C01574,257,1,25690.0,2,2,3,Need Attention,Mumbai
+C01575,35,2,64374.0,5,3,4,Loyal,Kolkata
+C01576,195,4,28245.0,3,4,3,Loyal,Kolkata
+C01577,42,1,1080.0,5,2,1,New or Promising,Chennai
+C01578,292,1,38144.0,2,2,3,Need Attention,Pune
+C01579,135,3,41230.5,3,4,4,Loyal,Chennai
+C01580,72,3,58763.0,4,4,4,Champions,Bengaluru
+C01581,405,1,24662.0,1,2,3,Lost,Bengaluru
+C01582,28,3,27158.0,5,4,3,Champions,Mumbai
+C01583,368,1,14636.5,1,2,2,Lost,Mumbai
+C01584,37,2,7042.0,5,3,1,Loyal,Pune
+C01585,195,2,7364.0,3,3,2,Loyal,Delhi
+C01586,21,5,96654.0,5,5,5,Champions,Hyderabad
+C01587,450,4,21368.0,1,4,3,At Risk,Kolkata
+C01588,285,4,34855.0,2,4,3,At Risk,Chennai
+C01589,331,1,3348.0,1,2,1,Lost,Mumbai
+C01590,496,7,98733.0,1,5,5,At Risk,Bengaluru
+C01591,413,2,25807.5,1,3,3,At Risk,Mumbai
+C01592,36,5,58292.5,5,5,4,Champions,Bengaluru
+C01593,342,9,54819.5,1,5,4,At Risk,Delhi
+C01594,303,11,175223.0,2,5,5,At Risk,Bengaluru
+C01595,118,8,93889.0,3,5,5,Loyal,Mumbai
+C01596,201,1,34078.0,3,2,3,Need Attention,Chennai
+C01597,189,1,870.0,3,2,1,Need Attention,Pune
+C01598,3,7,142607.5,5,5,5,Champions,Pune
+C01599,374,5,125591.0,1,5,5,At Risk,Delhi
+C01600,215,5,41022.5,2,5,4,At Risk,Delhi
+C01601,136,3,77134.5,3,4,5,Loyal,Delhi
+C01602,154,5,18667.5,3,5,2,Loyal,Delhi
+C01603,301,3,52705.0,2,4,4,At Risk,Mumbai
+C01604,106,2,56344.0,4,3,4,Loyal,Hyderabad
+C01605,305,2,3614.5,2,3,1,At Risk,Mumbai
+C01606,32,1,1160.0,5,2,1,New or Promising,Kolkata
+C01607,176,4,31186.0,3,4,3,Loyal,Bengaluru
+C01608,1,1,5910.0,5,2,1,New or Promising,Hyderabad
+C01609,269,2,63941.0,2,3,4,At Risk,Bengaluru
+C01610,26,2,5680.0,5,3,1,Loyal,Jaipur
+C01611,49,1,37323.5,4,2,3,New or Promising,Jaipur
+C01612,1,7,109749.5,5,5,5,Champions,Mumbai
+C01613,234,4,35508.0,2,4,3,At Risk,Jaipur
+C01614,421,2,8084.0,1,3,2,At Risk,Hyderabad
+C01615,440,6,53189.0,1,5,4,At Risk,Pune
+C01616,146,1,27630.0,3,2,3,Need Attention,Jaipur
+C01617,301,2,65268.0,2,3,4,At Risk,Pune
+C01618,172,1,3239.5,3,2,1,Need Attention,Kolkata
+C01619,25,2,20542.0,5,3,3,Loyal,Pune
+C01620,231,1,12480.0,2,2,2,Need Attention,Delhi
+C01621,104,1,18675.0,4,2,2,New or Promising,Mumbai
+C01622,29,7,48163.0,5,5,4,Champions,Hyderabad
+C01623,178,1,560.0,3,2,1,Need Attention,Mumbai
+C01624,397,1,3410.0,1,2,1,Lost,Bengaluru
+C01625,302,5,57182.0,2,5,4,At Risk,Chennai
+C01626,79,1,22160.0,4,2,3,New or Promising,Bengaluru
+C01627,74,2,19372.0,4,3,2,Loyal,Bengaluru
+C01628,41,9,151764.0,5,5,5,Champions,Jaipur
+C01629,23,1,24098.0,5,2,3,New or Promising,Jaipur
+C01630,325,5,38455.5,1,5,3,At Risk,Chennai
+C01631,248,1,3145.5,2,2,1,Need Attention,Jaipur
+C01632,135,1,2420.0,3,2,1,Need Attention,Hyderabad
+C01633,7,7,48747.0,5,5,4,Champions,Chennai
+C01634,500,1,4989.0,1,2,1,Lost,Bengaluru
+C01635,141,1,42569.0,3,2,4,Need Attention,Bengaluru
+C01636,112,5,40469.0,4,5,4,Champions,Kolkata
+C01637,156,2,3586.0,3,3,1,Loyal,Delhi
+C01638,143,1,22028.0,3,2,3,Need Attention,Chennai
+C01639,407,1,1060.0,1,2,1,Lost,Hyderabad
+C01640,505,1,22996.0,1,2,3,Lost,Jaipur
+C01641,35,1,14142.0,5,2,2,New or Promising,Pune
+C01642,6,2,6329.0,5,3,1,Loyal,Kolkata
+C01643,154,3,19062.0,3,4,2,Loyal,Pune
+C01644,151,1,19812.0,3,2,3,Need Attention,Jaipur
+C01645,106,1,6411.0,4,2,1,New or Promising,Pune
+C01646,304,1,24530.0,2,2,3,Need Attention,Delhi
+C01647,169,1,3530.0,3,2,1,Need Attention,Chennai
+C01648,41,1,31629.0,5,2,3,New or Promising,Hyderabad
+C01649,247,1,2352.0,2,2,1,Need Attention,Kolkata
+C01650,122,1,6368.5,3,2,1,Need Attention,Kolkata
+C01651,242,1,1016.5,2,2,1,Need Attention,Chennai
+C01652,23,3,83210.5,5,4,5,Champions,Hyderabad
+C01653,406,3,74856.0,1,4,4,At Risk,Chennai
+C01654,100,4,40874.0,4,4,4,Champions,Jaipur
+C01655,96,2,8082.0,4,3,2,Loyal,Mumbai
+C01656,17,1,1071.0,5,2,1,New or Promising,Hyderabad
+C01657,353,4,16543.0,1,4,2,At Risk,Jaipur
+C01658,281,1,2200.0,2,2,1,Need Attention,Kolkata
+C01659,147,2,39202.0,3,3,3,Loyal,Chennai
+C01660,355,2,3634.0,1,3,1,At Risk,Delhi
+C01661,488,1,51108.5,1,2,4,Lost,Chennai
+C01662,221,5,105508.0,2,5,5,At Risk,Pune
+C01663,101,6,78555.0,4,5,5,Champions,Mumbai
+C01664,187,11,161820.5,3,5,5,Loyal,Hyderabad
+C01665,35,2,20118.0,5,3,3,Loyal,Jaipur
+C01666,52,2,25908.0,4,3,3,Loyal,Jaipur
+C01667,144,1,6504.0,3,2,1,Need Attention,Bengaluru
+C01668,8,3,15733.5,5,4,2,Champions,Pune
+C01669,27,8,66045.5,5,5,4,Champions,Pune
+C01670,99,5,115899.5,4,5,5,Champions,Kolkata
+C01671,250,1,3010.0,2,2,1,Need Attention,Bengaluru
+C01672,139,1,3420.0,3,2,1,Need Attention,Pune
+C01673,16,2,29378.0,5,3,3,Loyal,Hyderabad
+C01674,288,1,8964.0,2,2,2,Need Attention,Jaipur
+C01675,110,8,48586.0,4,5,4,Champions,Pune
+C01676,442,1,6996.0,1,2,1,Lost,Delhi
+C01677,452,1,368.0,1,2,1,Lost,Bengaluru
+C01678,402,2,7194.0,1,3,2,At Risk,Pune
+C01679,488,11,221494.0,1,5,5,At Risk,Pune
+C01680,369,1,33600.0,1,2,3,Lost,Jaipur
+C01681,49,1,11241.0,4,2,2,New or Promising,Mumbai
+C01682,3,5,119996.0,5,5,5,Champions,Delhi
+C01683,503,3,73700.0,1,4,4,At Risk,Kolkata
+C01684,8,4,51252.5,5,4,4,Champions,Chennai
+C01686,125,1,8469.0,3,2,2,Need Attention,Bengaluru
+C01687,419,7,61474.5,1,5,4,At Risk,Hyderabad
+C01688,291,1,12510.0,2,2,2,Need Attention,Chennai
+C01689,366,3,6814.5,1,4,1,At Risk,Kolkata
+C01690,183,1,75094.0,3,2,4,Need Attention,Mumbai
+C01691,122,3,18344.0,3,4,2,Loyal,Chennai
+C01692,9,5,125156.5,5,5,5,Champions,Hyderabad
+C01693,253,5,90335.0,2,5,5,At Risk,Pune
+C01694,279,1,2327.5,2,2,1,Need Attention,Chennai
+C01695,466,13,300106.5,1,5,5,At Risk,Bengaluru
+C01696,162,4,78358.0,3,4,5,Loyal,Mumbai
+C01697,20,3,39300.0,5,4,3,Champions,Chennai
+C01698,428,1,43424.0,1,2,4,Lost,Pune
+C01699,393,3,36656.5,1,4,3,At Risk,Delhi
+C01700,250,1,520.0,2,2,1,Need Attention,Mumbai
+C01701,433,1,1358.0,1,2,1,Lost,Pune
+C01702,40,3,25149.5,5,4,3,Champions,Delhi
+C01703,487,1,2984.0,1,2,1,Lost,Kolkata
+C01704,29,1,6273.0,5,2,1,New or Promising,Chennai
+C01705,515,1,10112.0,1,2,2,Lost,Hyderabad
+C01706,279,1,28412.0,2,2,3,Need Attention,Chennai
+C01707,199,3,22347.0,3,4,3,Loyal,Hyderabad
+C01708,47,2,5922.5,5,3,1,Loyal,Chennai
+C01709,394,5,68618.0,1,5,4,At Risk,Kolkata
+C01710,509,1,26857.0,1,2,3,Lost,Bengaluru
+C01711,55,1,266.0,4,2,1,New or Promising,Delhi
+C01712,3,9,151495.0,5,5,5,Champions,Pune
+C01713,290,4,89923.0,2,4,5,At Risk,Kolkata
+C01714,52,4,69808.0,4,4,4,Champions,Jaipur
+C01715,102,2,29035.0,4,3,3,Loyal,Kolkata
+C01716,127,4,57037.0,3,4,4,Loyal,Kolkata
+C01717,9,4,17896.5,5,4,2,Champions,Delhi
+C01718,49,1,4080.0,4,2,1,New or Promising,Pune
+C01719,84,1,6884.5,4,2,1,New or Promising,Bengaluru
+C01720,10,2,21046.5,5,3,3,Loyal,Delhi
+C01721,450,3,16545.0,1,4,2,At Risk,Chennai
+C01722,61,3,17415.0,4,4,2,Champions,Kolkata
+C01723,31,4,8926.0,5,4,2,Champions,Jaipur
+C01724,1,5,73932.0,5,5,4,Champions,Delhi
+C01725,2,16,245413.0,5,5,5,Champions,Chennai
+C01726,3,6,56911.5,5,5,4,Champions,Jaipur
+C01727,277,1,26267.5,2,2,3,Need Attention,Chennai
+C01728,506,1,1833.5,1,2,1,Lost,Hyderabad
+C01729,71,5,27905.5,4,5,3,Champions,Jaipur
+C01730,158,2,21662.0,3,3,3,Loyal,Pune
+C01731,8,6,65187.0,5,5,4,Champions,Jaipur
+C01732,282,3,41803.0,2,4,4,At Risk,Mumbai
+C01733,210,2,24126.0,3,3,3,Loyal,Mumbai
+C01734,6,4,37210.0,5,4,3,Champions,Delhi
+C01735,332,5,52717.0,1,5,4,At Risk,Pune
+C01736,78,7,108307.0,4,5,5,Champions,Chennai
+C01737,376,1,670.0,1,2,1,Lost,Pune
+C01738,311,4,49803.0,2,4,4,At Risk,Hyderabad
+C01739,98,3,45460.5,4,4,4,Champions,Jaipur
+C01740,204,1,23414.0,3,2,3,Need Attention,Bengaluru
+C01741,361,3,13506.0,1,4,2,At Risk,Chennai
+C01742,150,2,15040.0,3,3,2,Loyal,Chennai
+C01743,4,1,10380.0,5,2,2,New or Promising,Chennai
+C01744,14,3,21227.5,5,4,3,Champions,Pune
+C01745,143,1,3543.5,3,2,1,Need Attention,Chennai
+C01746,208,3,69681.5,3,4,4,Loyal,Bengaluru
+C01747,6,5,98301.5,5,5,5,Champions,Bengaluru
+C01748,215,6,50883.5,2,5,4,At Risk,Kolkata
+C01749,19,5,25453.0,5,5,3,Champions,Mumbai
+C01750,166,6,98925.5,3,5,5,Loyal,Hyderabad
+C01751,11,1,16128.0,5,2,2,New or Promising,Bengaluru
+C01752,271,1,1260.0,2,2,1,Need Attention,Jaipur
+C01753,227,5,68694.5,2,5,4,At Risk,Delhi
+C01754,19,2,19892.0,5,3,3,Loyal,Pune
+C01755,17,1,5855.5,5,2,1,New or Promising,Mumbai
+C01756,44,4,39350.0,5,4,3,Champions,Jaipur
+C01757,63,1,5308.0,4,2,1,New or Promising,Delhi
+C01758,15,1,5956.0,5,2,1,New or Promising,Mumbai
+C01759,323,11,265398.5,1,5,5,At Risk,Delhi
+C01760,281,1,1404.0,2,2,1,Need Attention,Hyderabad
+C01761,11,2,4178.0,5,3,1,Loyal,Kolkata
+C01762,453,1,8181.5,1,2,2,Lost,Delhi
+C01763,193,2,31351.0,3,3,3,Loyal,Hyderabad
+C01764,400,3,36980.0,1,4,3,At Risk,Chennai
+C01765,102,2,19875.0,4,3,3,Loyal,Chennai
+C01766,95,1,5614.5,4,2,1,New or Promising,Kolkata
+C01767,239,2,40820.0,2,3,4,At Risk,Chennai
+C01768,235,1,14888.0,2,2,2,Need Attention,Kolkata
+C01769,67,1,2530.0,4,2,1,New or Promising,Pune
+C01770,376,2,10950.0,1,3,2,At Risk,Kolkata
+C01771,102,1,2692.0,4,2,1,New or Promising,Hyderabad
+C01772,149,5,83779.0,3,5,5,Loyal,Chennai
+C01773,143,1,4106.0,3,2,1,Need Attention,Kolkata
+C01774,166,5,40821.5,3,5,4,Loyal,Jaipur
+C01775,341,3,28580.0,1,4,3,At Risk,Bengaluru
+C01776,55,2,23135.0,4,3,3,Loyal,Pune
+C01777,162,5,146411.0,3,5,5,Loyal,Delhi
+C01778,214,7,70054.0,2,5,4,At Risk,Chennai
+C01779,207,1,21487.0,3,2,3,Need Attention,Pune
+C01780,57,4,42293.0,4,4,4,Champions,Mumbai
+C01781,249,3,34275.0,2,4,3,At Risk,Jaipur
+C01782,98,1,7928.0,4,2,2,New or Promising,Pune
+C01783,416,2,88858.0,1,3,5,At Risk,Jaipur
+C01784,315,1,3643.0,2,2,1,Need Attention,Jaipur
+C01785,154,3,33417.5,3,4,3,Loyal,Jaipur
+C01786,486,4,47557.0,1,4,4,At Risk,Delhi
+C01787,68,1,3070.0,4,2,1,New or Promising,Mumbai
+C01788,360,1,83518.0,1,2,5,Lost,Bengaluru
+C01789,3,8,99622.5,5,5,5,Champions,Mumbai
+C01790,268,1,35792.0,2,2,3,Need Attention,Kolkata
+C01791,161,2,10146.0,3,3,2,Loyal,Jaipur
+C01792,197,4,18677.5,3,4,2,Loyal,Chennai
+C01793,372,3,113568.5,1,4,5,At Risk,Kolkata
+C01794,22,5,120644.0,5,5,5,Champions,Chennai
+C01795,338,3,12456.0,1,4,2,At Risk,Kolkata
+C01796,182,1,592.0,3,2,1,Need Attention,Hyderabad
+C01797,149,1,4910.0,3,2,1,Need Attention,Jaipur
+C01798,283,1,660.0,2,2,1,Need Attention,Delhi
+C01799,118,1,7101.0,3,2,1,Need Attention,Kolkata
+C01800,339,1,2720.0,1,2,1,Lost,Pune
+C01801,258,1,19674.0,2,2,2,Need Attention,Chennai
+C01802,202,1,3988.0,3,2,1,Need Attention,Chennai
+C01803,263,6,86154.0,2,5,5,At Risk,Delhi
+C01804,69,2,13829.0,4,3,2,Loyal,Kolkata
+C01805,47,3,52861.0,5,4,4,Champions,Chennai
+C01806,118,5,67699.0,3,5,4,Loyal,Chennai
+C01807,22,1,10659.0,5,2,2,New or Promising,Kolkata
+C01808,100,6,54530.5,4,5,4,Champions,Chennai
+C01809,8,1,32784.0,5,2,3,New or Promising,Jaipur
+C01810,477,10,127767.5,1,5,5,At Risk,Chennai
+C01811,401,2,10965.0,1,3,2,At Risk,Delhi
+C01812,145,3,35687.5,3,4,3,Loyal,Mumbai
+C01813,101,3,33194.0,4,4,3,Champions,Delhi
+C01814,169,2,27808.0,3,3,3,Loyal,Hyderabad
+C01815,48,2,82092.0,4,3,5,Loyal,Mumbai
+C01816,375,4,41477.5,1,4,4,At Risk,Kolkata
+C01817,66,1,19447.5,4,2,2,New or Promising,Kolkata
+C01818,341,2,8058.5,1,3,2,At Risk,Mumbai
+C01819,487,1,650.0,1,2,1,Lost,Hyderabad
+C01820,461,1,15031.0,1,2,2,Lost,Kolkata
+C01821,204,1,7827.5,3,2,2,Need Attention,Chennai
+C01822,72,1,3592.5,4,2,1,New or Promising,Jaipur
+C01823,76,2,31844.0,4,3,3,Loyal,Pune
+C01824,217,4,54672.0,2,4,4,At Risk,Bengaluru
+C01825,486,1,4470.0,1,2,1,Lost,Hyderabad
+C01826,354,4,86319.0,1,4,5,At Risk,Bengaluru
+C01827,234,1,6681.0,2,2,1,Need Attention,Mumbai
+C01828,268,3,20956.0,2,4,3,At Risk,Jaipur
+C01829,268,2,26943.0,2,3,3,At Risk,Pune
+C01830,2,2,7173.0,5,3,2,Loyal,Bengaluru
+C01831,23,6,97786.0,5,5,5,Champions,Jaipur
+C01832,129,1,892.5,3,2,1,Need Attention,Pune
+C01833,174,1,24288.0,3,2,3,Need Attention,Pune
+C01834,56,4,81528.0,4,4,5,Champions,Pune
+C01835,181,6,52762.5,3,5,4,Loyal,Pune
+C01836,93,2,33600.0,4,3,3,Loyal,Jaipur
+C01837,47,4,22185.5,5,4,3,Champions,Pune
+C01838,66,10,114155.0,4,5,5,Champions,Bengaluru
+C01839,220,4,28133.5,2,4,3,At Risk,Jaipur
+C01840,395,12,169092.5,1,5,5,At Risk,Pune
+C01841,104,2,15962.0,4,3,2,Loyal,Chennai
+C01842,84,5,33513.0,4,5,3,Champions,Jaipur
+C01843,47,3,77906.0,5,4,5,Champions,Bengaluru
+C01844,129,5,78149.5,3,5,5,Loyal,Jaipur
+C01845,356,3,25310.5,1,4,3,At Risk,Delhi
+C01846,211,2,45572.0,3,3,4,Loyal,Hyderabad
+C01847,103,3,89627.0,4,4,5,Champions,Chennai
+C01848,306,3,24040.0,2,4,3,At Risk,Hyderabad
+C01849,253,1,4264.0,2,2,1,Need Attention,Chennai
+C01850,53,1,5400.0,4,2,1,New or Promising,Kolkata
+C01851,81,3,47530.0,4,4,4,Champions,Jaipur
+C01852,501,1,1340.0,1,2,1,Lost,Pune
+C01853,126,3,17230.0,3,4,2,Loyal,Jaipur
+C01854,10,5,84763.0,5,5,5,Champions,Hyderabad
+C01855,13,1,3210.0,5,2,1,New or Promising,Chennai
+C01856,331,2,58395.5,1,3,4,At Risk,Kolkata
+C01857,224,18,228432.0,2,5,5,At Risk,Jaipur
+C01858,255,3,27677.0,2,4,3,At Risk,Bengaluru
+C01859,93,9,83098.5,4,5,5,Champions,Delhi
+C01860,165,6,144641.0,3,5,5,Loyal,Chennai
+C01861,250,7,126675.0,2,5,5,At Risk,Kolkata
+C01862,52,6,153949.0,4,5,5,Champions,Chennai
+C01863,50,2,33488.0,4,3,3,Loyal,Kolkata
+C01864,214,13,194192.5,2,5,5,At Risk,Kolkata
+C01865,248,1,2033.0,2,2,1,Need Attention,Kolkata
+C01866,398,1,416.0,1,2,1,Lost,Jaipur
+C01867,264,1,17352.0,2,2,2,Need Attention,Pune
+C01868,490,2,16188.0,1,3,2,At Risk,Delhi
+C01869,111,3,12834.0,4,4,2,Champions,Delhi
+C01870,302,1,20464.0,2,2,3,Need Attention,Delhi
+C01872,369,2,3986.0,1,3,1,At Risk,Hyderabad
+C01873,163,10,149825.0,3,5,5,Loyal,Kolkata
+C01874,483,2,6102.0,1,3,1,At Risk,Hyderabad
+C01875,92,2,28236.0,4,3,3,Loyal,Delhi
+C01876,180,1,11160.0,3,2,2,Need Attention,Delhi
+C01877,346,2,57310.0,1,3,4,At Risk,Mumbai
+C01878,104,6,122898.5,4,5,5,Champions,Mumbai
+C01879,32,2,7354.5,5,3,2,Loyal,Bengaluru
+C01880,318,3,31717.0,2,4,3,At Risk,Pune
+C01881,305,3,41892.0,2,4,4,At Risk,Hyderabad
+C01882,11,8,84971.0,5,5,5,Champions,Mumbai
+C01883,88,6,93697.0,4,5,5,Champions,Hyderabad
+C01884,417,1,8667.0,1,2,2,Lost,Kolkata
+C01885,162,10,137164.5,3,5,5,Loyal,Bengaluru
+C01886,128,1,5430.0,3,2,1,Need Attention,Pune
+C01887,416,6,105558.5,1,5,5,At Risk,Kolkata
+C01888,345,1,9398.0,1,2,2,Lost,Delhi
+C01889,25,1,8969.0,5,2,2,New or Promising,Pune
+C01890,269,6,78054.5,2,5,5,At Risk,Chennai
+C01891,49,1,2496.5,4,2,1,New or Promising,Chennai
+C01892,7,3,16862.0,5,4,2,Champions,Mumbai
+C01893,207,1,37470.0,3,2,3,Need Attention,Pune
+C01895,224,2,35415.0,2,3,3,At Risk,Hyderabad
+C01896,446,2,35943.0,1,3,3,At Risk,Bengaluru
+C01897,221,3,67882.0,2,4,4,At Risk,Pune
+C01898,132,3,28519.0,3,4,3,Loyal,Jaipur
+C01899,1,4,46428.0,5,4,4,Champions,Pune
+C01900,81,9,156922.5,4,5,5,Champions,Jaipur
+C01901,325,5,48490.5,1,5,4,At Risk,Kolkata
+C01902,45,4,96605.5,5,4,5,Champions,Pune
+C01903,23,6,107119.5,5,5,5,Champions,Jaipur
+C01904,296,6,105023.5,2,5,5,At Risk,Mumbai
+C01905,368,2,25681.5,1,3,3,At Risk,Pune
+C01906,244,4,38063.5,2,4,3,At Risk,Bengaluru
+C01907,35,2,15364.0,5,3,2,Loyal,Chennai
+C01908,243,1,11579.0,2,2,2,Need Attention,Delhi
+C01909,484,1,8978.0,1,2,2,Lost,Pune
+C01910,95,1,544.0,4,2,1,New or Promising,Jaipur
+C01911,231,10,221114.5,2,5,5,At Risk,Jaipur
+C01912,17,6,59988.5,5,5,4,Champions,Delhi
+C01913,30,5,130090.5,5,5,5,Champions,Mumbai
+C01914,167,5,66125.5,3,5,4,Loyal,Chennai
+C01915,95,8,173731.0,4,5,5,Champions,Chennai
+C01916,72,1,59164.0,4,2,4,New or Promising,Chennai
+C01917,437,5,56709.0,1,5,4,At Risk,Mumbai
+C01918,80,1,19677.0,4,2,3,New or Promising,Jaipur
+C01919,127,1,7507.0,3,2,2,Need Attention,Hyderabad
+C01920,464,17,266519.5,1,5,5,At Risk,Jaipur
+C01921,396,1,7320.0,1,2,2,Lost,Kolkata
+C01922,41,3,48306.0,5,4,4,Champions,Delhi
+C01923,159,1,7680.0,3,2,2,Need Attention,Kolkata
+C01924,29,13,256610.0,5,5,5,Champions,Jaipur
+C01925,8,7,121389.5,5,5,5,Champions,Pune
+C01926,426,2,4440.0,1,3,1,At Risk,Hyderabad
+C01927,292,4,27241.5,2,4,3,At Risk,Mumbai
+C01928,377,3,71367.0,1,4,4,At Risk,Pune
+C01929,56,1,9690.0,4,2,2,New or Promising,Bengaluru
+C01930,460,1,5730.0,1,2,1,Lost,Kolkata
+C01931,30,8,52999.0,5,5,4,Champions,Kolkata
+C01932,23,7,111235.0,5,5,5,Champions,Delhi
+C01933,119,4,80600.5,3,4,5,Loyal,Chennai
+C01934,462,1,410.0,1,2,1,Lost,Mumbai
+C01935,223,1,39751.0,2,2,3,Need Attention,Hyderabad
+C01936,428,1,4348.0,1,2,1,Lost,Bengaluru
+C01937,197,1,3610.0,3,2,1,Need Attention,Bengaluru
+C01938,226,1,1070.0,2,2,1,Need Attention,Chennai
+C01939,289,1,8576.5,2,2,2,Need Attention,Kolkata
+C01940,5,6,77513.0,5,5,5,Champions,Chennai
+C01941,73,1,24633.0,4,2,3,New or Promising,Delhi
+C01942,248,1,1102.0,2,2,1,Need Attention,Pune
+C01943,191,3,34016.5,3,4,3,Loyal,Kolkata
+C01944,142,4,121052.0,3,4,5,Loyal,Bengaluru
+C01945,157,4,40885.0,3,4,4,Loyal,Mumbai
+C01946,202,6,38540.0,3,5,3,Loyal,Pune
+C01947,322,3,24158.0,2,4,3,At Risk,Kolkata
+C01948,178,6,129455.0,3,5,5,Loyal,Bengaluru
+C01949,516,1,34800.0,1,2,3,Lost,Chennai
+C01950,51,1,2760.0,4,2,1,New or Promising,Pune
+C01951,148,2,18318.0,3,3,2,Loyal,Pune
+C01952,19,7,186699.5,5,5,5,Champions,Pune
+C01953,385,10,131389.5,1,5,5,At Risk,Delhi
+C01954,367,2,34545.0,1,3,3,At Risk,Hyderabad
+C01955,123,1,16708.0,3,2,2,Need Attention,Jaipur
+C01956,252,3,7465.0,2,4,2,At Risk,Chennai
+C01957,275,5,60900.0,2,5,4,At Risk,Delhi
+C01958,83,6,56664.0,4,5,4,Champions,Mumbai
+C01959,225,8,157417.5,2,5,5,At Risk,Delhi
+C01960,26,2,26187.0,5,3,3,Loyal,Delhi
+C01961,86,1,69796.5,4,2,4,New or Promising,Mumbai
+C01962,4,2,999.0,5,3,1,Loyal,Pune
+C01963,5,7,68780.5,5,5,4,Champions,Kolkata
+C01964,100,2,41125.5,4,3,4,Loyal,Kolkata
+C01965,295,1,23255.5,2,2,3,Need Attention,Chennai
+C01966,338,2,20201.0,1,3,3,At Risk,Kolkata
+C01967,53,5,56383.0,4,5,4,Champions,Kolkata
+C01968,253,5,26477.0,2,5,3,At Risk,Bengaluru
+C01969,34,5,34481.0,5,5,3,Champions,Mumbai
+C01970,23,4,80296.0,5,4,5,Champions,Pune
+C01971,352,1,18340.0,1,2,2,Lost,Hyderabad
+C01972,49,1,47489.0,4,2,4,New or Promising,Pune
+C01973,74,1,4520.0,4,2,1,New or Promising,Jaipur
+C01974,372,5,69019.0,1,5,4,At Risk,Bengaluru
+C01975,448,1,77309.0,1,2,5,Lost,Hyderabad
+C01976,2,3,48795.0,5,4,4,Champions,Pune
+C01977,9,4,69620.0,5,4,4,Champions,Chennai
+C01978,353,1,7096.0,1,2,1,Lost,Hyderabad
+C01979,257,2,75160.5,2,3,4,At Risk,Bengaluru
+C01980,448,3,63834.0,1,4,4,At Risk,Chennai
+C01981,232,8,149698.0,2,5,5,At Risk,Kolkata
+C01982,263,1,10638.0,2,2,2,Need Attention,Jaipur
+C01983,522,1,2196.0,1,2,1,Lost,Pune
+C01984,316,1,7452.0,2,2,2,Need Attention,Kolkata
+C01985,116,3,30017.0,3,4,3,Loyal,Chennai
+C01986,5,5,75612.5,5,5,4,Champions,Jaipur
+C01987,455,1,22160.0,1,2,3,Lost,Pune
+C01988,358,1,10304.0,1,2,2,Lost,Chennai
+C01989,263,1,3940.0,2,2,1,Need Attention,Delhi
+C01990,42,3,26082.0,5,4,3,Champions,Bengaluru
+C01991,50,5,20216.0,4,5,3,Champions,Bengaluru
+C01992,301,7,91173.5,2,5,5,At Risk,Kolkata
+C01993,61,1,3430.0,4,2,1,New or Promising,Pune
+C01994,3,1,2376.0,5,2,1,New or Promising,Mumbai
+C01995,442,1,9630.0,1,2,2,Lost,Chennai
+C01996,383,2,56194.5,1,3,4,At Risk,Delhi
+C01997,2,7,96931.5,5,5,5,Champions,Pune
+C01998,105,3,85168.5,4,4,5,Champions,Jaipur
+C01999,271,5,79105.0,2,5,5,At Risk,Pune
+C02000,45,2,14650.0,5,3,2,Loyal,Mumbai
+C02001,284,7,101155.5,2,5,5,At Risk,Chennai
+C02002,5,8,61088.0,5,5,4,Champions,Jaipur
+C02003,41,3,17845.5,5,4,2,Champions,Bengaluru
+C02004,276,2,5023.0,2,3,1,At Risk,Chennai
+C02005,40,10,138137.0,5,5,5,Champions,Kolkata
+C02006,127,1,18786.0,3,2,2,Need Attention,Bengaluru
+C02007,220,1,630.0,2,2,1,Need Attention,Delhi
+C02008,197,2,31350.0,3,3,3,Loyal,Pune
+C02009,43,3,58118.0,5,4,4,Champions,Bengaluru
+C02010,438,2,99660.0,1,3,5,At Risk,Hyderabad
+C02011,2,4,104159.5,5,4,5,Champions,Bengaluru
+C02012,423,1,3017.0,1,2,1,Lost,Bengaluru
+C02013,190,4,60464.5,3,4,4,Loyal,Mumbai
+C02014,242,1,76095.5,2,2,4,Need Attention,Pune
+C02015,280,2,13822.0,2,3,2,At Risk,Chennai
+C02016,374,4,118318.5,1,4,5,At Risk,Mumbai
+C02017,1,6,11734.0,5,5,2,Champions,Mumbai
+C02018,307,3,10560.0,2,4,2,At Risk,Bengaluru
+C02019,280,10,98459.0,2,5,5,At Risk,Pune
+C02020,134,1,11827.5,3,2,2,Need Attention,Delhi
+C02021,339,2,31656.0,1,3,3,At Risk,Mumbai
+C02022,58,1,44990.0,4,2,4,New or Promising,Hyderabad
+C02023,39,6,73232.0,5,5,4,Champions,Mumbai
+C02024,330,3,33617.5,1,4,3,At Risk,Chennai
+C02025,59,1,11792.0,4,2,2,New or Promising,Mumbai
+C02026,52,3,26033.5,4,4,3,Champions,Chennai
+C02027,27,5,86445.5,5,5,5,Champions,Pune
+C02028,72,5,59256.0,4,5,4,Champions,Chennai
+C02029,165,4,24466.5,3,4,3,Loyal,Delhi
+C02030,44,4,94680.5,5,4,5,Champions,Mumbai
+C02031,348,2,43701.0,1,3,4,At Risk,Jaipur
+C02032,309,1,13962.0,2,2,2,Need Attention,Jaipur
+C02033,229,4,119215.5,2,4,5,At Risk,Kolkata
+C02034,84,4,38743.0,4,4,3,Champions,Delhi
+C02035,370,2,5241.0,1,3,1,At Risk,Hyderabad
+C02036,229,2,4890.5,2,3,1,At Risk,Pune
+C02037,342,2,20034.0,1,3,3,At Risk,Jaipur
+C02038,224,1,1160.0,2,2,1,Need Attention,Mumbai
+C02039,16,2,13018.0,5,3,2,Loyal,Pune
+C02040,83,2,50910.0,4,3,4,Loyal,Delhi
+C02041,19,4,58071.5,5,4,4,Champions,Mumbai
+C02042,354,3,68608.0,1,4,4,At Risk,Kolkata
+C02043,82,2,20300.0,4,3,3,Loyal,Jaipur
+C02044,248,4,115236.0,2,4,5,At Risk,Bengaluru
+C02045,406,5,28947.0,1,5,3,At Risk,Delhi
+C02046,204,2,13428.5,3,3,2,Loyal,Mumbai
+C02047,225,3,68166.0,2,4,4,At Risk,Chennai
+C02048,416,1,380.0,1,2,1,Lost,Jaipur
+C02049,67,1,11530.0,4,2,2,New or Promising,Jaipur
+C02050,8,1,340.0,5,2,1,New or Promising,Bengaluru
+C02051,139,2,16397.0,3,3,2,Loyal,Hyderabad
+C02052,35,2,10170.0,5,3,2,Loyal,Bengaluru
+C02053,439,2,28799.0,1,3,3,At Risk,Delhi
+C02054,214,2,3610.0,2,3,1,At Risk,Kolkata
+C02055,399,13,132699.5,1,5,5,At Risk,Chennai
+C02056,158,5,75341.5,3,5,4,Loyal,Kolkata
+C02057,291,1,2838.0,2,2,1,Need Attention,Hyderabad
+C02058,104,1,2079.0,4,2,1,New or Promising,Jaipur
+C02059,364,2,16332.0,1,3,2,At Risk,Mumbai
+C02060,406,1,2510.0,1,2,1,Lost,Mumbai
+C02061,106,1,20829.0,4,2,3,New or Promising,Kolkata
+C02062,243,1,8658.5,2,2,2,Need Attention,Chennai
+C02063,112,3,18535.0,4,4,2,Champions,Kolkata
+C02064,115,9,130035.5,3,5,5,Loyal,Jaipur
+C02065,64,3,8006.0,4,4,2,Champions,Mumbai
+C02066,39,9,125278.0,5,5,5,Champions,Delhi
+C02067,360,4,33387.0,1,4,3,At Risk,Bengaluru
+C02068,62,2,13857.0,4,3,2,Loyal,Hyderabad
+C02069,164,1,32020.0,3,2,3,Need Attention,Jaipur
+C02070,98,5,74786.0,4,5,4,Champions,Hyderabad
+C02071,258,1,570.0,2,2,1,Need Attention,Chennai
+C02072,273,4,50304.0,2,4,4,At Risk,Jaipur
+C02073,43,4,10048.0,5,4,2,Champions,Jaipur
+C02074,204,1,3488.0,3,2,1,Need Attention,Delhi
+C02075,72,6,167082.0,4,5,5,Champions,Mumbai
+C02076,65,1,44800.0,4,2,4,New or Promising,Bengaluru
+C02077,154,6,179893.0,3,5,5,Loyal,Jaipur
+C02078,86,1,16296.0,4,2,2,New or Promising,Mumbai
+C02079,84,1,26089.0,4,2,3,New or Promising,Mumbai
+C02080,257,4,70413.5,2,4,4,At Risk,Chennai
+C02081,349,6,196141.0,1,5,5,At Risk,Delhi
+C02082,150,1,4275.0,3,2,1,Need Attention,Kolkata
+C02083,98,6,84588.5,4,5,5,Champions,Jaipur
+C02084,314,2,35064.5,2,3,3,At Risk,Mumbai
+C02085,7,8,39742.5,5,5,3,Champions,Delhi
+C02086,281,1,10698.0,2,2,2,Need Attention,Kolkata
+C02087,129,1,22162.0,3,2,3,Need Attention,Chennai
+C02088,401,2,2840.0,1,3,1,At Risk,Kolkata
+C02089,236,3,32810.0,2,4,3,At Risk,Jaipur
+C02090,4,1,5379.0,5,2,1,New or Promising,Mumbai
+C02091,458,1,5912.0,1,2,1,Lost,Kolkata
+C02092,161,1,18847.0,3,2,2,Need Attention,Pune
+C02093,25,5,37860.0,5,5,3,Champions,Delhi
+C02094,450,3,17432.5,1,4,2,At Risk,Jaipur
+C02095,102,3,33517.5,4,4,3,Champions,Chennai
+C02096,374,1,12643.0,1,2,2,Lost,Pune
+C02097,3,5,69414.5,5,5,4,Champions,Delhi
+C02098,14,4,58857.5,5,4,4,Champions,Delhi
+C02099,287,5,94073.5,2,5,5,At Risk,Hyderabad
+C02100,420,1,1780.0,1,2,1,Lost,Delhi
+C02101,498,4,62243.5,1,4,4,At Risk,Kolkata
+C02102,13,4,22019.0,5,4,3,Champions,Delhi
+C02103,77,3,56956.0,4,4,4,Champions,Mumbai
+C02104,90,4,81603.5,4,4,5,Champions,Mumbai
+C02105,119,1,7654.0,3,2,2,Need Attention,Bengaluru
+C02106,321,5,163497.0,2,5,5,At Risk,Chennai
+C02107,195,1,15342.0,3,2,2,Need Attention,Chennai
+C02108,381,2,11806.5,1,3,2,At Risk,Jaipur
+C02109,81,2,32480.0,4,3,3,Loyal,Kolkata
+C02110,182,5,107902.5,3,5,5,Loyal,Kolkata
+C02111,51,1,2840.0,4,2,1,New or Promising,Mumbai
+C02112,457,1,872.0,1,2,1,Lost,Jaipur
+C02113,134,5,82764.5,3,5,5,Loyal,Mumbai
+C02114,83,10,185582.5,4,5,5,Champions,Kolkata
+C02115,264,3,30105.0,2,4,3,At Risk,Pune
+C02116,283,1,5785.5,2,2,1,Need Attention,Kolkata
+C02117,99,9,110630.5,4,5,5,Champions,Mumbai
+C02118,57,2,21924.5,4,3,3,Loyal,Delhi
+C02119,240,1,3210.0,2,2,1,Need Attention,Mumbai
+C02120,262,2,21918.0,2,3,3,At Risk,Hyderabad
+C02121,405,2,78790.0,1,3,5,At Risk,Bengaluru
+C02122,222,1,15600.0,2,2,2,Need Attention,Jaipur
+C02123,266,9,158644.0,2,5,5,At Risk,Pune
+C02124,24,1,2440.0,5,2,1,New or Promising,Mumbai
+C02125,390,1,64110.0,1,2,4,Lost,Kolkata
+C02126,240,3,127926.5,2,4,5,At Risk,Kolkata
+C02127,305,1,6904.0,2,2,1,Need Attention,Delhi
+C02128,400,1,3230.0,1,2,1,Lost,Kolkata
+C02129,123,3,56750.0,3,4,4,Loyal,Pune
+C02130,156,2,9405.5,3,3,2,Loyal,Pune
+C02131,188,1,3504.0,3,2,1,Need Attention,Delhi
+C02132,495,4,75177.0,1,4,4,At Risk,Kolkata
+C02133,187,1,9151.0,3,2,2,Need Attention,Bengaluru
+C02134,163,1,3695.0,3,2,1,Need Attention,Pune
+C02135,118,15,264989.5,3,5,5,Loyal,Mumbai
+C02136,9,12,140307.5,5,5,5,Champions,Pune
+C02137,241,1,7308.0,2,2,2,Need Attention,Hyderabad
+C02138,414,1,5228.0,1,2,1,Lost,Pune
+C02139,9,1,2967.0,5,2,1,New or Promising,Delhi
+C02140,76,1,630.0,4,2,1,New or Promising,Pune
+C02141,197,1,8410.0,3,2,2,Need Attention,Jaipur
+C02142,165,2,5298.0,3,3,1,Loyal,Bengaluru
+C02143,128,3,26158.0,3,4,3,Loyal,Kolkata
+C02144,480,5,73788.5,1,5,4,At Risk,Chennai
+C02145,50,10,130289.0,4,5,5,Champions,Bengaluru
+C02146,43,7,169613.0,5,5,5,Champions,Bengaluru
+C02147,15,3,33594.0,5,4,3,Champions,Bengaluru
+C02148,132,2,21023.5,3,3,3,Loyal,Delhi
+C02149,1,3,41624.0,5,4,4,Champions,Chennai
+C02150,353,5,48177.0,1,5,4,At Risk,Chennai
+C02151,247,1,21139.0,2,2,3,Need Attention,Pune
+C02152,172,6,90256.0,3,5,5,Loyal,Chennai
+C02153,440,2,75386.0,1,3,4,At Risk,Jaipur
+C02154,50,1,3260.0,4,2,1,New or Promising,Jaipur
+C02155,428,7,150194.0,1,5,5,At Risk,Jaipur
+C02156,32,1,96043.0,5,2,5,New or Promising,Kolkata
+C02157,210,8,69922.0,3,5,4,Loyal,Chennai
+C02158,255,2,17939.0,2,3,2,At Risk,Kolkata
+C02159,46,1,1380.0,5,2,1,New or Promising,Kolkata
+C02160,269,2,22157.0,2,3,3,At Risk,Hyderabad
+C02161,159,1,8466.5,3,2,2,Need Attention,Jaipur
+C02162,13,6,84531.5,5,5,5,Champions,Delhi
+C02163,4,9,165263.0,5,5,5,Champions,Kolkata
+C02164,478,3,115349.5,1,4,5,At Risk,Jaipur
+C02165,130,2,43836.0,3,3,4,Loyal,Chennai
+C02166,344,3,25776.5,1,4,3,At Risk,Bengaluru
+C02167,132,2,17190.0,3,3,2,Loyal,Pune
+C02168,106,1,846.0,4,2,1,New or Promising,Jaipur
+C02169,103,2,9257.0,4,3,2,Loyal,Kolkata
+C02170,43,2,8280.5,5,3,2,Loyal,Bengaluru
+C02171,253,1,39289.0,2,2,3,Need Attention,Chennai
+C02172,268,1,18020.0,2,2,2,Need Attention,Kolkata
+C02173,340,1,22710.0,1,2,3,Lost,Delhi
+C02174,1,1,2676.0,5,2,1,New or Promising,Bengaluru
+C02175,174,4,34320.5,3,4,3,Loyal,Delhi
+C02176,364,1,600.0,1,2,1,Lost,Bengaluru
+C02177,435,1,656.0,1,2,1,Lost,Kolkata
+C02178,198,1,520.0,3,2,1,Need Attention,Mumbai
+C02179,41,2,55550.0,5,3,4,Loyal,Chennai
+C02180,50,2,16848.0,4,3,2,Loyal,Kolkata
+C02181,47,6,106909.0,5,5,5,Champions,Delhi
+C02182,46,1,1064.0,5,2,1,New or Promising,Pune
+C02183,209,1,10179.0,3,2,2,Need Attention,Chennai
+C02184,385,6,77727.5,1,5,5,At Risk,Kolkata
+C02185,231,5,34022.0,2,5,3,At Risk,Chennai
+C02186,95,1,3100.0,4,2,1,New or Promising,Bengaluru
+C02187,261,4,96860.0,2,4,5,At Risk,Delhi
+C02188,311,2,16309.0,2,3,2,At Risk,Chennai
+C02189,17,4,76356.0,5,4,5,Champions,Hyderabad
+C02190,49,2,16890.0,4,3,2,Loyal,Delhi
+C02191,101,1,44286.0,4,2,4,New or Promising,Hyderabad
+C02192,59,1,40822.0,4,2,4,New or Promising,Bengaluru
+C02193,236,4,63858.5,2,4,4,At Risk,Hyderabad
+C02194,123,2,22825.0,3,3,3,Loyal,Kolkata
+C02195,63,1,3416.0,4,2,1,New or Promising,Mumbai
+C02196,276,2,14396.5,2,3,2,At Risk,Bengaluru
+C02197,2,2,20052.0,5,3,3,Loyal,Kolkata
+C02198,93,4,71688.0,4,4,4,Champions,Chennai
+C02199,449,1,6840.0,1,2,1,Lost,Hyderabad
+C02200,429,8,68927.5,1,5,4,At Risk,Hyderabad
+C02201,245,13,137286.5,2,5,5,At Risk,Chennai
+C02202,39,1,2930.0,5,2,1,New or Promising,Kolkata
+C02203,265,2,72678.0,2,3,4,At Risk,Bengaluru
+C02204,88,1,58491.0,4,2,4,New or Promising,Mumbai
+C02205,20,11,159016.0,5,5,5,Champions,Chennai
+C02206,77,4,32569.0,4,4,3,Champions,Hyderabad
+C02207,150,7,53560.0,3,5,4,Loyal,Bengaluru
+C02208,3,2,43250.5,5,3,4,Loyal,Chennai
+C02209,12,7,63995.5,5,5,4,Champions,Mumbai
+C02210,25,1,5839.5,5,2,1,New or Promising,Jaipur
+C02211,283,1,9500.0,2,2,2,Need Attention,Pune
+C02212,164,2,11959.0,3,3,2,Loyal,Jaipur
+C02213,54,1,31900.0,4,2,3,New or Promising,Jaipur
+C02214,98,1,12406.0,4,2,2,New or Promising,Delhi
+C02215,218,1,9306.0,2,2,2,Need Attention,Pune
+C02216,11,1,9100.0,5,2,2,New or Promising,Mumbai
+C02217,303,1,44005.0,2,2,4,Need Attention,Hyderabad
+C02218,88,1,27357.0,4,2,3,New or Promising,Chennai
+C02219,156,1,5031.0,3,2,1,Need Attention,Hyderabad
+C02220,11,2,13377.0,5,3,2,Loyal,Delhi
+C02221,109,2,25881.5,4,3,3,Loyal,Bengaluru
+C02222,247,4,40798.0,2,4,4,At Risk,Delhi
+C02223,256,3,7303.0,2,4,2,At Risk,Chennai
+C02224,124,6,41513.0,3,5,4,Loyal,Jaipur
+C02225,90,2,52714.0,4,3,4,Loyal,Delhi
+C02226,112,1,1890.0,4,2,1,New or Promising,Hyderabad
+C02227,218,5,92086.5,2,5,5,At Risk,Jaipur
+C02228,166,3,96328.0,3,4,5,Loyal,Kolkata
+C02229,116,5,18899.0,3,5,2,Loyal,Pune
+C02230,354,2,850.0,1,3,1,At Risk,Kolkata
+C02231,247,2,33368.0,2,3,3,At Risk,Hyderabad
+C02232,346,2,7883.0,1,3,2,At Risk,Hyderabad
+C02233,272,2,24844.0,2,3,3,At Risk,Chennai
+C02234,389,1,23156.0,1,2,3,Lost,Chennai
+C02235,499,4,121331.0,1,4,5,At Risk,Delhi
+C02236,260,4,9259.0,2,4,2,At Risk,Jaipur
+C02237,168,2,38100.0,3,3,3,Loyal,Bengaluru
+C02238,43,1,5307.0,5,2,1,New or Promising,Mumbai
+C02239,1,3,19781.0,5,4,3,Champions,Pune
+C02240,2,8,103699.0,5,5,5,Champions,Mumbai
+C02241,69,2,18204.0,4,3,2,Loyal,Bengaluru
+C02242,85,1,324.0,4,2,1,New or Promising,Delhi
+C02243,98,2,6174.0,4,3,1,Loyal,Bengaluru
+C02244,131,2,61565.0,3,3,4,Loyal,Delhi
+C02245,177,2,7793.0,3,3,2,Loyal,Hyderabad
+C02246,450,4,105413.0,1,4,5,At Risk,Chennai
+C02247,211,6,52502.0,3,5,4,Loyal,Kolkata
+C02248,99,10,163800.5,4,5,5,Champions,Delhi
+C02249,349,3,17558.0,1,4,2,At Risk,Pune
+C02250,145,4,38691.0,3,4,3,Loyal,Pune
+C02251,210,1,7398.0,3,2,2,Need Attention,Delhi
+C02252,12,1,15628.0,5,2,2,New or Promising,Kolkata
+C02253,313,4,61907.0,2,4,4,At Risk,Kolkata
+C02254,138,1,2392.0,3,2,1,Need Attention,Hyderabad
+C02255,493,2,17652.0,1,3,2,At Risk,Pune
+C02256,38,4,84931.0,5,4,5,Champions,Mumbai
+C02257,130,4,55444.5,3,4,4,Loyal,Jaipur
+C02258,161,3,52590.5,3,4,4,Loyal,Mumbai
+C02259,225,1,42104.0,2,2,4,Need Attention,Delhi
+C02260,138,3,23732.0,3,4,3,Loyal,Bengaluru
+C02261,1,7,94671.0,5,5,5,Champions,Kolkata
+C02262,293,1,33810.0,2,2,3,Need Attention,Pune
+C02263,222,2,47426.0,2,3,4,At Risk,Pune
+C02264,341,10,200528.5,1,5,5,At Risk,Bengaluru
+C02265,126,6,64801.5,3,5,4,Loyal,Hyderabad
+C02266,6,2,51867.0,5,3,4,Loyal,Jaipur
+C02267,8,8,74955.5,5,5,4,Champions,Delhi
+C02268,405,1,3442.0,1,2,1,Lost,Hyderabad
+C02269,332,2,8032.5,1,3,2,At Risk,Chennai
+C02270,150,3,86791.0,3,4,5,Loyal,Mumbai
+C02271,472,1,690.0,1,2,1,Lost,Pune
+C02272,66,1,5192.0,4,2,1,New or Promising,Delhi
+C02273,305,13,127329.0,2,5,5,At Risk,Hyderabad
+C02274,144,2,35260.0,3,3,3,Loyal,Jaipur
+C02275,78,1,4398.0,4,2,1,New or Promising,Jaipur
+C02276,393,2,55507.0,1,3,4,At Risk,Hyderabad
+C02277,131,3,26658.5,3,4,3,Loyal,Bengaluru
+C02278,19,11,273857.0,5,5,5,Champions,Mumbai
+C02279,213,1,9043.0,2,2,2,Need Attention,Mumbai
+C02280,487,1,15542.0,1,2,2,Lost,Kolkata
+C02281,118,2,10468.0,3,3,2,Loyal,Delhi
+C02282,40,1,6550.0,5,2,1,New or Promising,Delhi
+C02283,237,4,36861.5,2,4,3,At Risk,Jaipur
+C02284,101,1,25352.0,4,2,3,New or Promising,Jaipur
+C02285,56,3,78510.5,4,4,5,Champions,Chennai
+C02286,21,6,37602.0,5,5,3,Champions,Jaipur
+C02287,104,9,164293.0,4,5,5,Champions,Jaipur
+C02288,338,3,71941.0,1,4,4,At Risk,Jaipur
+C02289,176,13,160916.0,3,5,5,Loyal,Kolkata
+C02290,138,4,96391.0,3,4,5,Loyal,Bengaluru
+C02291,410,2,36021.5,1,3,3,At Risk,Hyderabad
+C02292,445,1,1558.0,1,2,1,Lost,Jaipur
+C02293,352,1,13917.5,1,2,2,Lost,Jaipur
+C02294,141,1,17838.0,3,2,2,Need Attention,Jaipur
+C02295,123,1,3591.0,3,2,1,Need Attention,Mumbai
+C02296,70,3,32455.0,4,4,3,Champions,Mumbai
+C02297,173,4,44005.0,3,4,4,Loyal,Chennai
+C02298,350,9,105032.5,1,5,5,At Risk,Pune
+C02299,50,1,3241.0,4,2,1,New or Promising,Bengaluru
+C02300,194,1,13800.0,3,2,2,Need Attention,Delhi
+C02301,87,5,22684.0,4,5,3,Champions,Pune
+C02302,371,2,21999.5,1,3,3,At Risk,Mumbai
+C02303,42,2,67323.0,5,3,4,Loyal,Jaipur
+C02304,315,1,54273.0,2,2,4,Need Attention,Jaipur
+C02305,22,5,38412.5,5,5,3,Champions,Jaipur
+C02306,313,3,29779.0,2,4,3,At Risk,Mumbai
+C02307,258,9,110293.5,2,5,5,At Risk,Chennai
+C02308,59,1,3068.5,4,2,1,New or Promising,Jaipur
+C02309,15,1,3134.0,5,2,1,New or Promising,Pune
+C02310,334,1,1501.0,1,2,1,Lost,Jaipur
+C02311,238,2,51612.0,2,3,4,At Risk,Pune
+C02312,13,3,66242.0,5,4,4,Champions,Kolkata
+C02313,72,4,37756.5,4,4,3,Champions,Hyderabad
+C02314,407,1,3217.0,1,2,1,Lost,Delhi
+C02315,181,2,44412.0,3,3,4,Loyal,Jaipur
+C02316,151,1,1195.0,3,2,1,Need Attention,Hyderabad
+C02317,285,15,265376.0,2,5,5,At Risk,Mumbai
+C02318,26,5,118766.5,5,5,5,Champions,Chennai
+C02319,272,5,118166.0,2,5,5,At Risk,Delhi
+C02320,342,10,108045.0,1,5,5,At Risk,Kolkata
+C02321,256,1,760.0,2,2,1,Need Attention,Pune
+C02322,137,2,10353.0,3,3,2,Loyal,Hyderabad
+C02323,493,2,2476.5,1,3,1,At Risk,Bengaluru
+C02324,273,2,13351.0,2,3,2,At Risk,Pune
+C02325,25,2,25683.0,5,3,3,Loyal,Delhi
+C02326,127,7,155253.0,3,5,5,Loyal,Delhi
+C02327,110,1,19369.0,4,2,2,New or Promising,Delhi
+C02328,299,2,76817.5,2,3,5,At Risk,Pune
+C02329,21,6,67884.5,5,5,4,Champions,Pune
+C02330,340,4,14848.0,1,4,2,At Risk,Bengaluru
+C02331,93,1,9173.5,4,2,2,New or Promising,Kolkata
+C02332,287,1,6733.5,2,2,1,Need Attention,Chennai
+C02333,270,1,6860.0,2,2,1,Need Attention,Pune
+C02334,5,1,1000.0,5,2,1,New or Promising,Kolkata
+C02335,71,3,77800.0,4,4,5,Champions,Bengaluru
+C02336,35,2,64459.0,5,3,4,Loyal,Jaipur
+C02337,289,1,7474.0,2,2,2,Need Attention,Mumbai
+C02338,236,2,31920.0,2,3,3,At Risk,Pune
+C02339,306,2,6254.0,2,3,1,At Risk,Bengaluru
+C02340,189,2,23138.0,3,3,3,Loyal,Jaipur
+C02341,43,8,201752.0,5,5,5,Champions,Bengaluru
+C02342,158,1,23517.0,3,2,3,Need Attention,Bengaluru
+C02343,83,1,5547.0,4,2,1,New or Promising,Jaipur
+C02344,108,1,7217.0,4,2,2,New or Promising,Mumbai
+C02345,433,4,60700.5,1,4,4,At Risk,Hyderabad
+C02346,310,7,89180.0,2,5,5,At Risk,Jaipur
+C02347,15,5,35236.5,5,5,3,Champions,Bengaluru
+C02348,57,1,11241.0,4,2,2,New or Promising,Pune
+C02349,504,1,4412.0,1,2,1,Lost,Mumbai
+C02350,134,5,84189.0,3,5,5,Loyal,Kolkata
+C02351,89,5,123888.5,4,5,5,Champions,Hyderabad
+C02352,16,1,7483.0,5,2,2,New or Promising,Jaipur
+C02353,220,5,71213.5,2,5,4,At Risk,Kolkata
+C02354,229,1,20739.0,2,2,3,Need Attention,Kolkata
+C02355,38,2,7581.0,5,3,2,Loyal,Mumbai
+C02356,8,6,89334.5,5,5,5,Champions,Pune
+C02357,101,2,124978.5,4,3,5,Loyal,Delhi
+C02358,451,2,5486.0,1,3,1,At Risk,Bengaluru
+C02359,10,5,38153.0,5,5,3,Champions,Pune
+C02360,252,9,111619.0,2,5,5,At Risk,Mumbai
+C02361,142,4,30078.0,3,4,3,Loyal,Kolkata
+C02362,11,2,15030.0,5,3,2,Loyal,Mumbai
+C02363,52,1,29631.0,4,2,3,New or Promising,Delhi
+C02364,380,2,17670.0,1,3,2,At Risk,Kolkata
+C02365,37,4,85989.5,5,4,5,Champions,Mumbai
+C02366,79,1,10040.0,4,2,2,New or Promising,Jaipur
+C02367,342,2,17079.0,1,3,2,At Risk,Hyderabad
+C02368,383,1,27568.0,1,2,3,Lost,Kolkata
+C02369,21,2,17518.0,5,3,2,Loyal,Delhi
+C02370,111,2,32300.0,4,3,3,Loyal,Chennai
+C02371,86,2,17861.0,4,3,2,Loyal,Bengaluru
+C02372,54,4,37751.5,4,4,3,Champions,Bengaluru
+C02373,117,4,28798.5,3,4,3,Loyal,Bengaluru
+C02374,338,4,44005.5,1,4,4,At Risk,Mumbai
+C02375,408,1,18781.0,1,2,2,Lost,Pune
+C02376,400,1,9271.0,1,2,2,Lost,Hyderabad
+C02377,91,1,690.0,4,2,1,New or Promising,Mumbai
+C02378,49,1,5158.5,4,2,1,New or Promising,Mumbai
+C02379,9,5,21726.0,5,5,3,Champions,Bengaluru
+C02380,347,1,4458.0,1,2,1,Lost,Pune
+C02381,1,1,9790.0,5,2,2,New or Promising,Kolkata
+C02382,131,11,69172.5,3,5,4,Loyal,Chennai
+C02383,113,4,25289.5,4,4,3,Champions,Mumbai
+C02384,275,2,71237.0,2,3,4,At Risk,Hyderabad
+C02386,67,2,21410.5,4,3,3,Loyal,Hyderabad
+C02387,90,9,154404.0,4,5,5,Champions,Chennai
+C02388,137,1,7696.0,3,2,2,Need Attention,Pune
+C02389,143,1,10146.0,3,2,2,Need Attention,Hyderabad
+C02390,404,1,1263.5,1,2,1,Lost,Chennai
+C02391,118,2,16584.0,3,3,2,Loyal,Mumbai
+C02392,272,1,19209.0,2,2,2,Need Attention,Hyderabad
+C02393,43,4,13038.0,5,4,2,Champions,Hyderabad
+C02394,1,3,8620.5,5,4,2,Champions,Mumbai
+C02395,115,7,112961.0,3,5,5,Loyal,Kolkata
+C02396,348,4,58648.0,1,4,4,At Risk,Jaipur
+C02397,56,1,2490.0,4,2,1,New or Promising,Hyderabad
+C02398,29,2,22860.0,5,3,3,Loyal,Mumbai
+C02399,482,1,4254.0,1,2,1,Lost,Bengaluru
+C02400,233,3,37192.0,2,4,3,At Risk,Hyderabad
+C02401,161,1,5422.5,3,2,1,Need Attention,Kolkata
+C02402,108,8,235500.0,4,5,5,Champions,Jaipur
+C02403,9,4,73320.0,5,4,4,Champions,Kolkata
+C02404,114,1,2352.0,4,2,1,New or Promising,Delhi
+C02405,276,3,81000.5,2,4,5,At Risk,Hyderabad
+C02406,235,3,13508.0,2,4,2,At Risk,Chennai
+C02407,182,3,7290.0,3,4,2,Loyal,Hyderabad
+C02408,224,9,217695.0,2,5,5,At Risk,Chennai
+C02409,172,8,125794.0,3,5,5,Loyal,Pune
+C02410,70,3,82698.0,4,4,5,Champions,Hyderabad
+C02411,219,3,8792.0,2,4,2,At Risk,Mumbai
+C02412,402,10,97775.5,1,5,5,At Risk,Delhi
+C02413,305,1,5590.0,2,2,1,Need Attention,Delhi
+C02414,115,6,44591.5,3,5,4,Loyal,Jaipur
+C02415,26,1,4096.0,5,2,1,New or Promising,Chennai
+C02416,2,6,70959.5,5,5,4,Champions,Jaipur
+C02417,480,1,13264.0,1,2,2,Lost,Pune
+C02418,98,9,140196.0,4,5,5,Champions,Mumbai
+C02419,48,2,43270.0,4,3,4,Loyal,Kolkata
+C02420,206,2,23812.5,3,3,3,Loyal,Chennai
+C02421,108,7,182500.5,4,5,5,Champions,Pune
+C02422,35,1,1930.0,5,2,1,New or Promising,Hyderabad
+C02423,96,3,33712.5,4,4,3,Champions,Delhi
+C02424,402,1,2672.0,1,2,1,Lost,Delhi
+C02425,10,4,45479.5,5,4,4,Champions,Delhi
+C02426,48,2,17786.0,4,3,2,Loyal,Bengaluru
+C02427,200,2,17930.0,3,3,2,Loyal,Kolkata
+C02428,381,3,14518.0,1,4,2,At Risk,Kolkata
+C02429,455,4,46460.5,1,4,4,At Risk,Kolkata
+C02430,142,4,53019.5,3,4,4,Loyal,Bengaluru
+C02431,70,1,20720.0,4,2,3,New or Promising,Chennai
+C02432,332,1,8816.0,1,2,2,Lost,Jaipur
+C02433,266,2,11226.0,2,3,2,At Risk,Chennai
+C02434,288,2,27956.5,2,3,3,At Risk,Pune
+C02435,55,6,55761.0,4,5,4,Champions,Jaipur
+C02436,124,8,74365.5,3,5,4,Loyal,Jaipur
+C02437,285,1,6774.0,2,2,1,Need Attention,Kolkata
+C02438,277,4,47108.0,2,4,4,At Risk,Kolkata
+C02439,66,5,44882.5,4,5,4,Champions,Kolkata
+C02440,392,7,72562.0,1,5,4,At Risk,Pune
+C02441,269,4,39889.5,2,4,3,At Risk,Chennai
+C02442,358,1,2149.0,1,2,1,Lost,Jaipur
+C02443,145,2,83903.0,3,3,5,Loyal,Kolkata
+C02444,6,3,13668.5,5,4,2,Champions,Chennai
+C02445,325,1,20484.0,1,2,3,Lost,Chennai
+C02446,17,6,96048.5,5,5,5,Champions,Delhi
+C02447,141,2,64077.0,3,3,4,Loyal,Pune
+C02448,210,1,20194.0,3,2,3,Need Attention,Bengaluru
+C02449,26,8,193496.5,5,5,5,Champions,Kolkata
+C02450,71,2,4661.0,4,3,1,Loyal,Hyderabad
+C02451,278,1,5776.5,2,2,1,Need Attention,Mumbai
+C02452,325,5,68313.5,1,5,4,At Risk,Jaipur
+C02453,345,1,12186.5,1,2,2,Lost,Delhi
+C02454,224,1,5134.0,2,2,1,Need Attention,Pune
+C02455,121,2,8025.0,3,3,2,Loyal,Pune
+C02456,7,3,24786.0,5,4,3,Champions,Hyderabad
+C02457,220,5,88531.0,2,5,5,At Risk,Hyderabad
+C02458,6,4,42837.0,5,4,4,Champions,Bengaluru
+C02459,104,2,42005.0,4,3,4,Loyal,Jaipur
+C02460,68,4,21974.0,4,4,3,Champions,Kolkata
+C02461,64,2,47209.5,4,3,4,Loyal,Kolkata
+C02462,365,2,8086.0,1,3,2,At Risk,Hyderabad
+C02463,196,4,72858.5,3,4,4,Loyal,Kolkata
+C02464,64,5,131034.0,4,5,5,Champions,Kolkata
+C02465,112,1,2144.0,4,2,1,New or Promising,Hyderabad
+C02466,17,3,84356.0,5,4,5,Champions,Hyderabad
+C02467,104,7,156464.5,4,5,5,Champions,Kolkata
+C02468,363,2,12384.5,1,3,2,At Risk,Pune
+C02469,70,2,39842.0,4,3,3,Loyal,Pune
+C02470,106,1,10244.0,4,2,2,New or Promising,Jaipur
+C02471,72,8,66653.5,4,5,4,Champions,Hyderabad
+C02472,103,1,14782.0,4,2,2,New or Promising,Pune
+C02473,403,1,20222.0,1,2,3,Lost,Kolkata
+C02474,322,5,105269.0,2,5,5,At Risk,Jaipur
+C02475,108,12,81250.5,4,5,5,Champions,Kolkata
+C02476,2,6,60781.5,5,5,4,Champions,Hyderabad
+C02477,204,2,4064.0,3,3,1,Loyal,Chennai
+C02478,132,5,46207.0,3,5,4,Loyal,Mumbai
+C02479,180,3,162631.0,3,4,5,Loyal,Chennai
+C02480,371,1,24490.0,1,2,3,Lost,Mumbai
+C02481,64,1,3590.0,4,2,1,New or Promising,Hyderabad
+C02482,170,1,7130.0,3,2,1,Need Attention,Mumbai
+C02483,194,1,12082.0,3,2,2,Need Attention,Mumbai
+C02484,39,9,193460.5,5,5,5,Champions,Bengaluru
+C02485,78,2,15816.0,4,3,2,Loyal,Chennai
+C02486,53,9,145856.0,4,5,5,Champions,Delhi
+C02487,260,5,149462.0,2,5,5,At Risk,Mumbai
+C02488,30,1,15357.0,5,2,2,New or Promising,Mumbai
+C02489,394,3,32248.5,1,4,3,At Risk,Hyderabad
+C02490,120,1,5552.0,3,2,1,Need Attention,Hyderabad
+C02491,295,2,8960.5,2,3,2,At Risk,Jaipur
+C02492,432,2,8451.0,1,3,2,At Risk,Kolkata
+C02493,223,1,3170.0,2,2,1,Need Attention,Bengaluru
+C02494,16,14,167006.0,5,5,5,Champions,Hyderabad
+C02495,118,2,33568.0,3,3,3,Loyal,Mumbai
+C02496,532,1,7830.0,1,2,2,Lost,Jaipur
+C02497,9,11,180749.5,5,5,5,Champions,Bengaluru
+C02498,161,8,113225.0,3,5,5,Loyal,Bengaluru
+C02499,103,4,78179.5,4,4,5,Champions,Mumbai
+C02500,91,3,29431.5,4,4,3,Champions,Jaipur
